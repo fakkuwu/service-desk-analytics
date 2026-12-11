@@ -1,0 +1,623 @@
+Timestamp,Issue Type,Urgency,Steps Tried,Ticket ID,Department
+09/01/2025 08:49:00,Peripheral (Monitor/Dock/Keyboard),Medium,Reinstalled app,TKT-1001,HR
+09/01/2025 15:14:00,Printer / Scanner,Low,Checked cables,TKT-1002,HR
+09/02/2025 12:56:00,Password Reset / Account Lockout,High,Checked Wi-Fi connection,TKT-1003,Admissions
+09/04/2025 11:30:00,Software Install / License,Medium,Reinstalled app,TKT-1004,Marketing
+09/04/2025 13:07:00,Software Install / License,Low,Reinstalled app,TKT-1005,IT
+09/04/2025 16:20:00,Email / Outlook,Low,Cleared browser cache,TKT-1006,Finance
+09/04/2025 09:10:00,Network / Wi-Fi,High,Unplugged and replugged,TKT-1007,Operations
+09/05/2025 15:52:00,Access Request (AD/Groups),Low,Cleared browser cache,TKT-1008,Admissions
+09/05/2025 09:22:00,Printer / Scanner,High,None,TKT-1009,IT
+09/05/2025 14:29:00,Printer / Scanner,Medium,Cleared browser cache,TKT-1010,Admissions
+09/08/2025 15:09:00,Hardware - Laptop/Desktop,Low,Reinstalled app,TKT-1011,Student Services
+09/09/2025 14:50:00,Printer / Scanner,Medium,Cleared browser cache,TKT-1012,Instruction
+09/09/2025 09:43:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1013,Finance
+09/09/2025 09:58:00,VPN / Remote Access,Medium,Unplugged and replugged,TKT-1014,IT
+09/10/2025 16:48:00,Network / Wi-Fi,Medium,Checked Wi-Fi connection,TKT-1015,Instruction
+09/10/2025 12:27:00,Access Request (AD/Groups),Medium,Tried another device,TKT-1016,Student Services
+09/11/2025 11:52:00,Email / Outlook,High,Reinstalled app,TKT-1017,IT
+09/12/2025 11:45:00,Peripheral (Monitor/Dock/Keyboard),Medium,Unplugged and replugged,TKT-1018,Instruction
+09/12/2025 09:26:00,Access Request (AD/Groups),Low,None,TKT-1019,HR
+09/15/2025 09:26:00,Network / Wi-Fi,Medium,Tried another device,TKT-1020,Admissions
+09/15/2025 10:14:00,Peripheral (Monitor/Dock/Keyboard),Low,Cleared browser cache,TKT-1021,Finance
+09/15/2025 16:33:00,Password Reset / Account Lockout,Low,Reset password via self-service,TKT-1022,Student Services
+09/16/2025 16:33:00,Email / Outlook,Medium,Checked Wi-Fi connection,TKT-1023,Admissions
+09/16/2025 10:03:00,Password Reset / Account Lockout,Medium,Reinstalled app,TKT-1024,Finance
+09/16/2025 08:43:00,Password Reset / Account Lockout,Low,Checked Wi-Fi connection,TKT-1025,IT
+09/16/2025 16:09:00,Hardware - Laptop/Desktop,Medium,Checked Wi-Fi connection,TKT-1026,Instruction
+09/18/2025 12:06:00,Network / Wi-Fi,Low,Checked cables,TKT-1027,HR
+09/18/2025 15:58:00,Hardware - Laptop/Desktop,Low,None,TKT-1028,HR
+09/18/2025 14:05:00,Printer / Scanner,Medium,Reinstalled app,TKT-1029,HR
+09/23/2025 12:31:00,Peripheral (Monitor/Dock/Keyboard),Low,Tried another device,TKT-1030,Finance
+09/24/2025 16:26:00,Network / Wi-Fi,Medium,Cleared browser cache,TKT-1031,Student Services
+09/29/2025 09:08:00,Password Reset / Account Lockout,High,Unplugged and replugged,TKT-1032,HR
+09/29/2025 10:45:00,Software Install / License,High,Tried another device,TKT-1033,Finance
+09/30/2025 13:55:00,Network / Wi-Fi,Low,Restarted computer,TKT-1034,Operations
+09/30/2025 16:26:00,Software Install / License,Medium,Checked Wi-Fi connection,TKT-1035,Marketing
+09/30/2025 13:55:00,Software Install / License,Low,Restarted computer,TKT-1036,Admissions
+10/01/2025 08:46:00,VPN / Remote Access,Medium,Tried another device,TKT-1037,Admissions
+10/01/2025 13:43:00,Hardware - Laptop/Desktop,Low,Unplugged and replugged,TKT-1038,HR
+10/02/2025 08:42:00,Email / Outlook,Low,Reset password via self-service,TKT-1039,Finance
+10/02/2025 14:38:00,Access Request (AD/Groups),High,Tried another device,TKT-1040,IT
+10/03/2025 16:36:00,Password Reset / Account Lockout,Medium,Checked cables,TKT-1041,Finance
+10/03/2025 12:30:00,Network / Wi-Fi,Low,Cleared browser cache,TKT-1042,IT
+10/03/2025 09:16:00,Software Install / License,Low,Checked cables,TKT-1043,Instruction
+10/03/2025 08:47:00,Network / Wi-Fi,Medium,Cleared browser cache,TKT-1044,Instruction
+10/06/2025 09:41:00,Password Reset / Account Lockout,Low,Unplugged and replugged,TKT-1045,Instruction
+10/06/2025 13:19:00,Peripheral (Monitor/Dock/Keyboard),Medium,Restarted computer,TKT-1046,IT
+10/06/2025 11:35:00,Printer / Scanner,High,Tried another device,TKT-1047,HR
+10/07/2025 16:17:00,Hardware - Laptop/Desktop,High,Tried another device,TKT-1048,Finance
+10/07/2025 08:01:00,Hardware - Laptop/Desktop,High,None,TKT-1049,Student Services
+10/08/2025 12:47:00,Email / Outlook,High,Reset password via self-service,TKT-1050,Finance
+10/08/2025 15:18:00,Email / Outlook,High,Checked Wi-Fi connection,TKT-1051,Marketing
+10/08/2025 12:53:00,VPN / Remote Access,Low,Checked Wi-Fi connection,TKT-1052,Finance
+10/09/2025 16:14:00,Printer / Scanner,Low,Cleared browser cache,TKT-1053,Marketing
+10/09/2025 15:40:00,Hardware - Laptop/Desktop,High,Checked Wi-Fi connection,TKT-1054,Admissions
+10/10/2025 11:26:00,Printer / Scanner,High,None,TKT-1055,Marketing
+10/13/2025 10:08:00,Hardware - Laptop/Desktop,Critical,Cleared browser cache,TKT-1056,Instruction
+10/13/2025 08:22:00,Peripheral (Monitor/Dock/Keyboard),High,None,TKT-1057,Finance
+10/13/2025 12:14:00,Access Request (AD/Groups),Critical,Tried another device,TKT-1058,Instruction
+10/14/2025 13:11:00,Hardware - Laptop/Desktop,High,Checked Wi-Fi connection,TKT-1059,Operations
+10/15/2025 12:27:00,Peripheral (Monitor/Dock/Keyboard),Low,Restarted computer,TKT-1060,Finance
+10/15/2025 13:14:00,Hardware - Laptop/Desktop,Critical,Checked cables,TKT-1061,Finance
+10/15/2025 13:46:00,Hardware - Laptop/Desktop,Low,None,TKT-1062,Student Services
+10/15/2025 15:56:00,Email / Outlook,Low,Reset password via self-service,TKT-1063,Operations
+10/16/2025 10:29:00,Access Request (AD/Groups),Low,Checked cables,TKT-1064,Finance
+10/16/2025 09:21:00,Access Request (AD/Groups),Medium,Checked cables,TKT-1065,Student Services
+10/16/2025 12:46:00,Password Reset / Account Lockout,Low,None,TKT-1066,Student Services
+10/20/2025 15:37:00,Password Reset / Account Lockout,Medium,Reinstalled app,TKT-1067,Student Services
+10/20/2025 08:35:00,Email / Outlook,Low,Restarted computer,TKT-1068,HR
+10/20/2025 12:28:00,Peripheral (Monitor/Dock/Keyboard),Medium,Reset password via self-service,TKT-1069,Student Services
+10/21/2025 15:56:00,Password Reset / Account Lockout,Medium,None,TKT-1070,Operations
+10/22/2025 12:01:00,Email / Outlook,High,Unplugged and replugged,TKT-1071,Student Services
+10/22/2025 09:06:00,Email / Outlook,Low,Unplugged and replugged,TKT-1072,Finance
+10/23/2025 16:30:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1073,Admissions
+10/23/2025 10:04:00,Network / Wi-Fi,High,Reset password via self-service,TKT-1074,Operations
+10/23/2025 11:12:00,Hardware - Laptop/Desktop,Low,None,TKT-1075,HR
+10/23/2025 08:04:00,Network / Wi-Fi,Low,Unplugged and replugged,TKT-1076,Instruction
+10/24/2025 12:26:00,Network / Wi-Fi,Low,Cleared browser cache,TKT-1077,Finance
+10/24/2025 12:21:00,Printer / Scanner,Low,Restarted computer,TKT-1078,Instruction
+10/27/2025 16:15:00,Password Reset / Account Lockout,Medium,Cleared browser cache,TKT-1079,Marketing
+10/28/2025 12:50:00,Printer / Scanner,Low,None,TKT-1080,Operations
+10/29/2025 14:12:00,Password Reset / Account Lockout,High,None,TKT-1081,Instruction
+10/29/2025 14:13:00,Password Reset / Account Lockout,Low,Tried another device,TKT-1082,Admissions
+10/29/2025 12:50:00,Network / Wi-Fi,Low,Cleared browser cache,TKT-1083,Admissions
+10/30/2025 16:14:00,Email / Outlook,Low,None,TKT-1084,Finance
+10/31/2025 16:04:00,VPN / Remote Access,Low,Restarted computer,TKT-1085,Instruction
+10/31/2025 11:17:00,Hardware - Laptop/Desktop,Medium,Reinstalled app,TKT-1086,Finance
+10/31/2025 15:15:00,Printer / Scanner,Medium,Unplugged and replugged,TKT-1087,Student Services
+11/03/2025 15:49:00,Network / Wi-Fi,Medium,None,TKT-1088,IT
+11/04/2025 16:43:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1089,Finance
+11/05/2025 11:18:00,Software Install / License,High,Reset password via self-service,TKT-1090,IT
+11/05/2025 16:11:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1091,Operations
+11/05/2025 13:35:00,Software Install / License,Low,Reset password via self-service,TKT-1092,Admissions
+11/05/2025 09:47:00,Network / Wi-Fi,Medium,Reinstalled app,TKT-1093,Marketing
+11/07/2025 13:20:00,Email / Outlook,Low,Checked cables,TKT-1094,Finance
+11/07/2025 08:46:00,Password Reset / Account Lockout,Low,Restarted computer,TKT-1095,Finance
+11/10/2025 14:15:00,Hardware - Laptop/Desktop,Low,Tried another device,TKT-1096,IT
+11/10/2025 12:30:00,Email / Outlook,Medium,Checked Wi-Fi connection,TKT-1097,Finance
+11/10/2025 09:03:00,Password Reset / Account Lockout,Low,None,TKT-1098,Finance
+11/10/2025 11:21:00,VPN / Remote Access,Medium,Checked cables,TKT-1099,Marketing
+11/11/2025 08:49:00,Network / Wi-Fi,Low,None,TKT-1100,Finance
+11/12/2025 08:39:00,Peripheral (Monitor/Dock/Keyboard),Low,Reset password via self-service,TKT-1101,Student Services
+11/13/2025 11:42:00,Peripheral (Monitor/Dock/Keyboard),Low,Tried another device,TKT-1102,Finance
+11/13/2025 12:04:00,Access Request (AD/Groups),Low,Unplugged and replugged,TKT-1103,IT
+11/13/2025 14:40:00,Access Request (AD/Groups),High,Tried another device,TKT-1104,HR
+11/13/2025 09:09:00,Software Install / License,Medium,Reinstalled app,TKT-1105,HR
+11/14/2025 08:35:00,Hardware - Laptop/Desktop,Low,Reset password via self-service,TKT-1106,HR
+11/17/2025 12:22:00,Printer / Scanner,Low,Reinstalled app,TKT-1107,Finance
+11/17/2025 09:40:00,Password Reset / Account Lockout,Medium,Restarted computer,TKT-1108,IT
+11/18/2025 11:26:00,Password Reset / Account Lockout,Low,Restarted computer,TKT-1109,Finance
+11/18/2025 16:47:00,VPN / Remote Access,Critical,Reset password via self-service,TKT-1110,Admissions
+11/19/2025 14:04:00,Email / Outlook,Medium,None,TKT-1111,Marketing
+11/19/2025 10:55:00,Printer / Scanner,Medium,Unplugged and replugged,TKT-1112,Instruction
+11/19/2025 15:41:00,VPN / Remote Access,Medium,Tried another device,TKT-1113,Student Services
+11/19/2025 12:03:00,Hardware - Laptop/Desktop,Medium,Reset password via self-service,TKT-1114,Instruction
+11/20/2025 12:01:00,VPN / Remote Access,Low,Reset password via self-service,TKT-1115,Instruction
+11/20/2025 09:49:00,Hardware - Laptop/Desktop,Low,None,TKT-1116,Instruction
+11/21/2025 14:54:00,Network / Wi-Fi,Low,None,TKT-1117,Instruction
+11/21/2025 15:22:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1118,Operations
+11/24/2025 14:59:00,Network / Wi-Fi,Low,Reinstalled app,TKT-1119,Admissions
+11/24/2025 11:24:00,Hardware - Laptop/Desktop,Low,Cleared browser cache,TKT-1120,Student Services
+11/24/2025 14:18:00,Password Reset / Account Lockout,High,None,TKT-1121,Student Services
+11/25/2025 12:40:00,Printer / Scanner,Low,Restarted computer,TKT-1122,Marketing
+11/25/2025 14:50:00,Hardware - Laptop/Desktop,Low,None,TKT-1123,Instruction
+11/25/2025 10:29:00,Software Install / License,Medium,Unplugged and replugged,TKT-1124,Marketing
+11/25/2025 15:16:00,Software Install / License,Medium,Unplugged and replugged,TKT-1125,Admissions
+11/26/2025 14:11:00,VPN / Remote Access,Low,None,TKT-1126,Operations
+11/26/2025 10:26:00,Hardware - Laptop/Desktop,Medium,Unplugged and replugged,TKT-1127,Admissions
+11/26/2025 09:32:00,Access Request (AD/Groups),Medium,Checked cables,TKT-1128,Operations
+11/28/2025 10:22:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1129,IT
+11/28/2025 08:06:00,Network / Wi-Fi,Medium,Unplugged and replugged,TKT-1130,Student Services
+11/28/2025 09:17:00,Printer / Scanner,Critical,Restarted computer,TKT-1131,Student Services
+11/28/2025 10:09:00,Hardware - Laptop/Desktop,Medium,Reinstalled app,TKT-1132,HR
+12/01/2025 12:56:00,Printer / Scanner,Medium,Unplugged and replugged,TKT-1133,Student Services
+12/01/2025 13:38:00,Software Install / License,High,Reset password via self-service,TKT-1134,Student Services
+12/02/2025 16:06:00,Password Reset / Account Lockout,Low,Checked Wi-Fi connection,TKT-1135,Finance
+12/02/2025 10:58:00,Password Reset / Account Lockout,Medium,Restarted computer,TKT-1136,Admissions
+12/03/2025 12:24:00,Email / Outlook,Medium,None,TKT-1137,Admissions
+12/04/2025 15:37:00,VPN / Remote Access,High,None,TKT-1138,Finance
+12/04/2025 08:15:00,Network / Wi-Fi,High,Restarted computer,TKT-1139,Finance
+12/04/2025 12:08:00,Network / Wi-Fi,Low,Restarted computer,TKT-1140,Admissions
+12/05/2025 12:20:00,Software Install / License,Medium,Restarted computer,TKT-1141,Finance
+12/05/2025 16:18:00,VPN / Remote Access,Critical,Reinstalled app,TKT-1142,Finance
+12/05/2025 10:47:00,Peripheral (Monitor/Dock/Keyboard),Low,Unplugged and replugged,TKT-1143,Marketing
+12/05/2025 13:40:00,Hardware - Laptop/Desktop,Medium,Tried another device,TKT-1144,Finance
+12/08/2025 11:59:00,Software Install / License,Medium,Restarted computer,TKT-1145,Operations
+12/08/2025 10:30:00,Email / Outlook,High,Reinstalled app,TKT-1146,IT
+12/08/2025 11:59:00,Email / Outlook,Medium,None,TKT-1147,Finance
+12/09/2025 14:03:00,Network / Wi-Fi,Medium,None,TKT-1148,Instruction
+12/09/2025 11:16:00,VPN / Remote Access,Low,Reset password via self-service,TKT-1149,Admissions
+12/09/2025 14:23:00,Password Reset / Account Lockout,Critical,Unplugged and replugged,TKT-1150,Student Services
+12/10/2025 11:29:00,VPN / Remote Access,Low,Checked cables,TKT-1151,IT
+12/10/2025 12:20:00,Email / Outlook,Critical,Checked cables,TKT-1152,Student Services
+12/10/2025 16:18:00,Printer / Scanner,Medium,Cleared browser cache,TKT-1153,Marketing
+12/10/2025 16:38:00,Password Reset / Account Lockout,High,Unplugged and replugged,TKT-1154,Admissions
+12/12/2025 08:28:00,Peripheral (Monitor/Dock/Keyboard),Low,Checked Wi-Fi connection,TKT-1155,Operations
+12/12/2025 13:05:00,Email / Outlook,High,Cleared browser cache,TKT-1156,IT
+12/15/2025 10:26:00,Password Reset / Account Lockout,Low,Unplugged and replugged,TKT-1157,Finance
+12/15/2025 10:23:00,Peripheral (Monitor/Dock/Keyboard),High,None,TKT-1158,HR
+12/15/2025 14:14:00,Email / Outlook,Medium,Checked cables,TKT-1159,Student Services
+12/16/2025 10:39:00,Hardware - Laptop/Desktop,Medium,Reset password via self-service,TKT-1160,Operations
+12/17/2025 08:58:00,Password Reset / Account Lockout,Critical,Checked Wi-Fi connection,TKT-1161,Instruction
+12/17/2025 12:04:00,Printer / Scanner,Low,None,TKT-1162,HR
+12/17/2025 14:58:00,Printer / Scanner,Low,Tried another device,TKT-1163,Operations
+12/22/2025 10:59:00,Software Install / License,High,Checked cables,TKT-1164,Admissions
+12/22/2025 13:55:00,Access Request (AD/Groups),Medium,Unplugged and replugged,TKT-1165,Operations
+12/22/2025 14:15:00,Password Reset / Account Lockout,High,Reinstalled app,TKT-1166,Admissions
+12/22/2025 12:10:00,Password Reset / Account Lockout,Medium,Restarted computer,TKT-1167,Marketing
+12/24/2025 12:09:00,Email / Outlook,Low,Tried another device,TKT-1168,Instruction
+12/24/2025 11:19:00,Password Reset / Account Lockout,Medium,Unplugged and replugged,TKT-1169,Finance
+12/24/2025 15:56:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1170,Operations
+12/24/2025 14:46:00,Password Reset / Account Lockout,Medium,None,TKT-1171,Finance
+12/26/2025 13:43:00,Hardware - Laptop/Desktop,Low,None,TKT-1172,Student Services
+12/26/2025 11:11:00,Software Install / License,Medium,None,TKT-1173,Student Services
+12/29/2025 08:41:00,Software Install / License,High,Reset password via self-service,TKT-1174,Operations
+12/29/2025 12:02:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1175,Operations
+12/29/2025 10:31:00,Network / Wi-Fi,Medium,Checked Wi-Fi connection,TKT-1176,HR
+12/30/2025 12:54:00,Software Install / License,Medium,None,TKT-1177,Instruction
+12/31/2025 12:08:00,Network / Wi-Fi,Low,Checked cables,TKT-1178,Instruction
+12/31/2025 13:33:00,Access Request (AD/Groups),Low,Reset password via self-service,TKT-1179,Operations
+12/31/2025 13:56:00,VPN / Remote Access,Medium,Checked Wi-Fi connection,TKT-1180,Finance
+01/01/2026 10:23:00,Printer / Scanner,Medium,Reset password via self-service,TKT-1181,Instruction
+01/02/2026 15:00:00,Printer / Scanner,Low,Unplugged and replugged,TKT-1182,HR
+01/05/2026 14:01:00,Hardware - Laptop/Desktop,Medium,Reinstalled app,TKT-1183,Marketing
+01/05/2026 11:57:00,Printer / Scanner,Medium,Reinstalled app,TKT-1184,Student Services
+01/05/2026 16:29:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1185,Operations
+01/06/2026 13:59:00,Printer / Scanner,Medium,Cleared browser cache,TKT-1186,Finance
+01/06/2026 11:12:00,VPN / Remote Access,Medium,None,TKT-1187,IT
+01/06/2026 09:16:00,Printer / Scanner,Medium,Cleared browser cache,TKT-1188,Admissions
+01/07/2026 11:32:00,Network / Wi-Fi,High,None,TKT-1189,Instruction
+01/08/2026 08:04:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1190,Marketing
+01/08/2026 16:46:00,VPN / Remote Access,High,None,TKT-1191,Instruction
+01/08/2026 16:55:00,Password Reset / Account Lockout,Low,None,TKT-1192,IT
+01/09/2026 09:04:00,VPN / Remote Access,High,Unplugged and replugged,TKT-1193,Instruction
+01/09/2026 08:55:00,Email / Outlook,Low,Checked cables,TKT-1194,Instruction
+01/13/2026 16:27:00,Hardware - Laptop/Desktop,Medium,None,TKT-1195,Instruction
+01/13/2026 12:09:00,Network / Wi-Fi,High,Tried another device,TKT-1196,Admissions
+01/13/2026 13:43:00,Hardware - Laptop/Desktop,High,Cleared browser cache,TKT-1197,HR
+01/14/2026 08:25:00,Hardware - Laptop/Desktop,Low,Checked cables,TKT-1198,Admissions
+01/14/2026 12:05:00,Network / Wi-Fi,High,Reinstalled app,TKT-1199,Student Services
+01/15/2026 10:14:00,Hardware - Laptop/Desktop,High,Reinstalled app,TKT-1200,IT
+01/15/2026 12:36:00,Network / Wi-Fi,Medium,Tried another device,TKT-1201,Finance
+01/15/2026 09:51:00,Hardware - Laptop/Desktop,Medium,Checked Wi-Fi connection,TKT-1202,Student Services
+01/15/2026 14:04:00,Email / Outlook,Medium,Tried another device,TKT-1203,IT
+01/16/2026 14:00:00,Hardware - Laptop/Desktop,High,Tried another device,TKT-1204,HR
+01/16/2026 11:22:00,Password Reset / Account Lockout,Low,None,TKT-1205,Admissions
+01/16/2026 16:53:00,Email / Outlook,Medium,Reinstalled app,TKT-1206,Marketing
+01/21/2026 09:28:00,Hardware - Laptop/Desktop,High,Checked cables,TKT-1207,Marketing
+01/21/2026 15:43:00,Network / Wi-Fi,Medium,Checked cables,TKT-1208,Finance
+01/22/2026 12:01:00,Hardware - Laptop/Desktop,Medium,Checked cables,TKT-1209,Operations
+01/22/2026 08:06:00,Network / Wi-Fi,Medium,Tried another device,TKT-1210,IT
+01/22/2026 10:00:00,VPN / Remote Access,Low,Tried another device,TKT-1211,Marketing
+01/22/2026 14:09:00,Password Reset / Account Lockout,Low,Restarted computer,TKT-1212,Instruction
+01/26/2026 14:11:00,Hardware - Laptop/Desktop,Medium,Checked Wi-Fi connection,TKT-1213,Admissions
+01/27/2026 12:52:00,Password Reset / Account Lockout,High,Checked cables,TKT-1214,Operations
+01/27/2026 10:52:00,Peripheral (Monitor/Dock/Keyboard),Medium,Reinstalled app,TKT-1215,Operations
+01/28/2026 12:19:00,VPN / Remote Access,Medium,Restarted computer,TKT-1216,Finance
+01/29/2026 09:22:00,Peripheral (Monitor/Dock/Keyboard),Medium,Tried another device,TKT-1217,Instruction
+01/30/2026 08:02:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1218,Marketing
+01/30/2026 11:00:00,Password Reset / Account Lockout,Low,Reset password via self-service,TKT-1219,Marketing
+01/30/2026 10:38:00,Network / Wi-Fi,Critical,Restarted computer,TKT-1220,HR
+02/02/2026 13:51:00,Software Install / License,Low,Checked cables,TKT-1221,Finance
+02/02/2026 12:06:00,VPN / Remote Access,Medium,None,TKT-1222,IT
+02/02/2026 09:37:00,Access Request (AD/Groups),Low,Unplugged and replugged,TKT-1223,Operations
+02/04/2026 16:39:00,Password Reset / Account Lockout,Medium,Unplugged and replugged,TKT-1224,HR
+02/04/2026 14:22:00,Network / Wi-Fi,Low,None,TKT-1225,Finance
+02/04/2026 15:16:00,Hardware - Laptop/Desktop,Medium,Cleared browser cache,TKT-1226,Instruction
+02/06/2026 14:05:00,Printer / Scanner,Medium,Reinstalled app,TKT-1227,Finance
+02/09/2026 15:30:00,Password Reset / Account Lockout,Medium,Unplugged and replugged,TKT-1228,Finance
+02/09/2026 12:35:00,VPN / Remote Access,Low,Restarted computer,TKT-1229,Finance
+02/11/2026 14:41:00,VPN / Remote Access,Medium,Unplugged and replugged,TKT-1230,Admissions
+02/12/2026 10:14:00,Network / Wi-Fi,Low,Checked cables,TKT-1231,Finance
+02/12/2026 13:43:00,Peripheral (Monitor/Dock/Keyboard),Low,Reinstalled app,TKT-1232,IT
+02/13/2026 16:32:00,Hardware - Laptop/Desktop,Low,Checked Wi-Fi connection,TKT-1233,Student Services
+02/16/2026 14:11:00,Software Install / License,Medium,Tried another device,TKT-1234,Instruction
+02/16/2026 13:42:00,Access Request (AD/Groups),Medium,Reinstalled app,TKT-1235,Student Services
+02/16/2026 15:44:00,Hardware - Laptop/Desktop,High,None,TKT-1236,IT
+02/17/2026 13:48:00,Software Install / License,Low,Cleared browser cache,TKT-1237,Instruction
+02/17/2026 09:09:00,Peripheral (Monitor/Dock/Keyboard),Medium,Tried another device,TKT-1238,Student Services
+02/18/2026 08:48:00,Hardware - Laptop/Desktop,Low,Checked cables,TKT-1239,IT
+02/18/2026 08:49:00,Password Reset / Account Lockout,Low,Reinstalled app,TKT-1240,HR
+02/19/2026 08:27:00,Hardware - Laptop/Desktop,High,None,TKT-1241,IT
+02/23/2026 14:49:00,Hardware - Laptop/Desktop,Medium,Restarted computer,TKT-1242,IT
+02/23/2026 10:40:00,Software Install / License,High,Tried another device,TKT-1243,Finance
+02/23/2026 10:37:00,Printer / Scanner,Medium,Checked cables,TKT-1244,Student Services
+02/23/2026 15:44:00,Email / Outlook,Critical,Reinstalled app,TKT-1245,Operations
+02/24/2026 14:11:00,Password Reset / Account Lockout,High,None,TKT-1246,Instruction
+02/24/2026 11:06:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1247,Student Services
+02/24/2026 14:38:00,Hardware - Laptop/Desktop,High,Reinstalled app,TKT-1248,Instruction
+02/25/2026 11:49:00,Peripheral (Monitor/Dock/Keyboard),Medium,Restarted computer,TKT-1249,Operations
+02/25/2026 13:05:00,Email / Outlook,Medium,Tried another device,TKT-1250,Instruction
+02/25/2026 16:17:00,Hardware - Laptop/Desktop,Low,Reinstalled app,TKT-1251,Admissions
+02/26/2026 15:29:00,Password Reset / Account Lockout,High,Tried another device,TKT-1252,Marketing
+02/26/2026 14:46:00,Printer / Scanner,Medium,Checked cables,TKT-1253,Finance
+02/27/2026 09:47:00,Hardware - Laptop/Desktop,Medium,Reinstalled app,TKT-1254,Finance
+02/27/2026 09:55:00,Software Install / License,Medium,Unplugged and replugged,TKT-1255,Student Services
+02/27/2026 13:38:00,Network / Wi-Fi,Low,Reset password via self-service,TKT-1256,Marketing
+02/27/2026 10:26:00,Email / Outlook,High,Checked cables,TKT-1257,Finance
+03/02/2026 08:34:00,Software Install / License,Low,Checked Wi-Fi connection,TKT-1258,Marketing
+03/03/2026 16:01:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1259,Student Services
+03/03/2026 13:29:00,Peripheral (Monitor/Dock/Keyboard),Low,Reset password via self-service,TKT-1260,Instruction
+03/03/2026 14:12:00,Hardware - Laptop/Desktop,Low,Checked Wi-Fi connection,TKT-1261,Instruction
+03/03/2026 08:44:00,Software Install / License,High,Reinstalled app,TKT-1262,Marketing
+03/04/2026 13:09:00,Software Install / License,Medium,Reset password via self-service,TKT-1263,HR
+03/04/2026 14:15:00,Password Reset / Account Lockout,Medium,Reinstalled app,TKT-1264,Instruction
+03/05/2026 13:13:00,Hardware - Laptop/Desktop,Medium,Reinstalled app,TKT-1265,Operations
+03/05/2026 12:57:00,Hardware - Laptop/Desktop,Medium,Restarted computer,TKT-1266,Student Services
+03/05/2026 12:22:00,Printer / Scanner,Medium,None,TKT-1267,Instruction
+03/05/2026 09:12:00,Software Install / License,Low,None,TKT-1268,IT
+03/06/2026 15:26:00,VPN / Remote Access,High,Tried another device,TKT-1269,IT
+03/06/2026 08:41:00,Hardware - Laptop/Desktop,Low,Checked Wi-Fi connection,TKT-1270,Operations
+03/06/2026 08:15:00,Access Request (AD/Groups),Medium,Cleared browser cache,TKT-1271,IT
+03/06/2026 15:07:00,Hardware - Laptop/Desktop,High,None,TKT-1272,Admissions
+03/09/2026 13:05:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1273,Marketing
+03/09/2026 12:23:00,Email / Outlook,High,Tried another device,TKT-1274,Instruction
+03/10/2026 13:49:00,Software Install / License,Low,Checked Wi-Fi connection,TKT-1275,IT
+03/10/2026 08:36:00,Peripheral (Monitor/Dock/Keyboard),High,Unplugged and replugged,TKT-1276,Instruction
+03/10/2026 11:28:00,Peripheral (Monitor/Dock/Keyboard),Medium,None,TKT-1277,Admissions
+03/11/2026 10:48:00,Password Reset / Account Lockout,High,Reset password via self-service,TKT-1278,Instruction
+03/11/2026 09:33:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1279,Marketing
+03/11/2026 10:16:00,Access Request (AD/Groups),High,Unplugged and replugged,TKT-1280,Admissions
+03/12/2026 10:35:00,Hardware - Laptop/Desktop,High,None,TKT-1281,Instruction
+03/12/2026 11:22:00,Software Install / License,Medium,Tried another device,TKT-1282,Admissions
+03/13/2026 16:58:00,Peripheral (Monitor/Dock/Keyboard),High,Unplugged and replugged,TKT-1283,Operations
+03/16/2026 09:30:00,Hardware - Laptop/Desktop,Low,Unplugged and replugged,TKT-1284,Admissions
+03/16/2026 13:07:00,Printer / Scanner,High,Reinstalled app,TKT-1285,Admissions
+03/16/2026 09:11:00,Password Reset / Account Lockout,High,Cleared browser cache,TKT-1286,IT
+03/20/2026 10:15:00,VPN / Remote Access,Medium,Cleared browser cache,TKT-1287,Student Services
+03/20/2026 16:11:00,Peripheral (Monitor/Dock/Keyboard),Low,Reset password via self-service,TKT-1288,Admissions
+03/20/2026 08:43:00,Network / Wi-Fi,Low,Reinstalled app,TKT-1289,Operations
+03/20/2026 09:37:00,Access Request (AD/Groups),Medium,Restarted computer,TKT-1290,HR
+03/23/2026 08:31:00,Password Reset / Account Lockout,Low,Checked Wi-Fi connection,TKT-1291,Marketing
+03/24/2026 09:03:00,VPN / Remote Access,High,Reinstalled app,TKT-1292,HR
+03/25/2026 15:01:00,Password Reset / Account Lockout,High,Cleared browser cache,TKT-1293,Finance
+03/26/2026 11:44:00,Email / Outlook,Low,Cleared browser cache,TKT-1294,Student Services
+03/26/2026 14:14:00,Access Request (AD/Groups),Low,Reinstalled app,TKT-1295,HR
+03/27/2026 08:54:00,Email / Outlook,High,None,TKT-1296,Admissions
+03/27/2026 12:18:00,Peripheral (Monitor/Dock/Keyboard),High,Checked cables,TKT-1297,Instruction
+03/30/2026 13:50:00,Email / Outlook,Medium,Cleared browser cache,TKT-1298,Marketing
+03/30/2026 08:16:00,Password Reset / Account Lockout,Medium,None,TKT-1299,IT
+03/30/2026 08:33:00,Printer / Scanner,High,Cleared browser cache,TKT-1300,Student Services
+04/01/2026 12:37:00,Email / Outlook,Low,Reinstalled app,TKT-1301,Admissions
+04/01/2026 16:38:00,Network / Wi-Fi,Critical,Tried another device,TKT-1302,Instruction
+04/01/2026 14:00:00,VPN / Remote Access,Medium,Checked Wi-Fi connection,TKT-1303,HR
+04/02/2026 15:34:00,Password Reset / Account Lockout,Medium,Reinstalled app,TKT-1304,Operations
+04/02/2026 08:18:00,Network / Wi-Fi,Medium,Checked Wi-Fi connection,TKT-1305,HR
+04/02/2026 13:33:00,VPN / Remote Access,Medium,Restarted computer,TKT-1306,Admissions
+04/03/2026 12:47:00,Software Install / License,Medium,Reset password via self-service,TKT-1307,Instruction
+04/06/2026 10:45:00,Software Install / License,Low,Restarted computer,TKT-1308,IT
+04/06/2026 13:19:00,Hardware - Laptop/Desktop,Medium,None,TKT-1309,Operations
+04/07/2026 09:51:00,Hardware - Laptop/Desktop,Medium,Reinstalled app,TKT-1310,Operations
+04/07/2026 10:43:00,Network / Wi-Fi,High,Tried another device,TKT-1311,Finance
+04/07/2026 14:45:00,Hardware - Laptop/Desktop,Medium,Cleared browser cache,TKT-1312,Operations
+04/07/2026 12:09:00,VPN / Remote Access,Medium,None,TKT-1313,HR
+04/09/2026 13:49:00,Printer / Scanner,High,Unplugged and replugged,TKT-1314,Marketing
+04/09/2026 12:55:00,Software Install / License,Medium,Reinstalled app,TKT-1315,Instruction
+04/09/2026 10:15:00,Software Install / License,High,Checked cables,TKT-1316,Instruction
+04/10/2026 14:33:00,Software Install / License,High,Cleared browser cache,TKT-1317,Operations
+04/14/2026 09:20:00,Software Install / License,Critical,Checked Wi-Fi connection,TKT-1318,Finance
+04/14/2026 08:33:00,VPN / Remote Access,Medium,Cleared browser cache,TKT-1319,IT
+04/15/2026 08:31:00,Email / Outlook,Low,Restarted computer,TKT-1320,Admissions
+04/15/2026 14:39:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1321,Marketing
+04/15/2026 09:13:00,Hardware - Laptop/Desktop,Critical,Tried another device,TKT-1322,IT
+04/15/2026 11:18:00,Printer / Scanner,Low,Unplugged and replugged,TKT-1323,Finance
+04/16/2026 08:16:00,Software Install / License,High,Checked cables,TKT-1324,Student Services
+04/16/2026 13:23:00,Printer / Scanner,Low,Cleared browser cache,TKT-1325,Operations
+04/20/2026 16:17:00,Printer / Scanner,High,Reinstalled app,TKT-1326,Student Services
+04/21/2026 14:02:00,Hardware - Laptop/Desktop,Medium,Checked cables,TKT-1327,Finance
+04/21/2026 14:28:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1328,Finance
+04/21/2026 15:52:00,Hardware - Laptop/Desktop,Medium,Restarted computer,TKT-1329,Instruction
+04/21/2026 15:30:00,Network / Wi-Fi,Medium,Unplugged and replugged,TKT-1330,Finance
+04/22/2026 16:29:00,VPN / Remote Access,Low,Cleared browser cache,TKT-1331,Marketing
+04/22/2026 12:08:00,Software Install / License,Medium,Restarted computer,TKT-1332,Instruction
+04/22/2026 16:10:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1333,HR
+04/23/2026 08:02:00,Email / Outlook,High,Checked Wi-Fi connection,TKT-1334,Finance
+04/23/2026 12:57:00,Password Reset / Account Lockout,Medium,Restarted computer,TKT-1335,Marketing
+04/23/2026 11:32:00,Password Reset / Account Lockout,Medium,Cleared browser cache,TKT-1336,Marketing
+04/23/2026 09:43:00,Software Install / License,High,Reset password via self-service,TKT-1337,Student Services
+05/01/2026 14:57:00,Hardware - Laptop/Desktop,Medium,Cleared browser cache,TKT-1338,Instruction
+05/01/2026 12:21:00,VPN / Remote Access,Low,Reset password via self-service,TKT-1339,Operations
+05/01/2026 13:33:00,Email / Outlook,Critical,Restarted computer,TKT-1340,Instruction
+05/01/2026 12:04:00,Password Reset / Account Lockout,High,Checked Wi-Fi connection,TKT-1341,HR
+05/05/2026 12:10:00,Password Reset / Account Lockout,Medium,Checked cables,TKT-1342,HR
+05/05/2026 11:00:00,Software Install / License,Critical,Tried another device,TKT-1343,IT
+05/05/2026 12:25:00,Password Reset / Account Lockout,High,Cleared browser cache,TKT-1344,Admissions
+05/07/2026 10:25:00,Password Reset / Account Lockout,Medium,Unplugged and replugged,TKT-1345,HR
+05/07/2026 14:44:00,Access Request (AD/Groups),Low,Unplugged and replugged,TKT-1346,Admissions
+05/07/2026 09:49:00,Printer / Scanner,High,Reinstalled app,TKT-1347,Student Services
+05/07/2026 08:58:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1348,Operations
+05/08/2026 11:00:00,Peripheral (Monitor/Dock/Keyboard),Medium,Reset password via self-service,TKT-1349,Student Services
+05/11/2026 11:18:00,Peripheral (Monitor/Dock/Keyboard),Low,Reinstalled app,TKT-1350,Marketing
+05/11/2026 09:52:00,Network / Wi-Fi,Medium,Cleared browser cache,TKT-1351,IT
+05/11/2026 12:32:00,Password Reset / Account Lockout,Low,Unplugged and replugged,TKT-1352,IT
+05/12/2026 14:25:00,VPN / Remote Access,High,None,TKT-1353,Finance
+05/15/2026 15:51:00,Hardware - Laptop/Desktop,High,Unplugged and replugged,TKT-1354,HR
+05/15/2026 16:13:00,Password Reset / Account Lockout,Critical,Checked Wi-Fi connection,TKT-1355,Admissions
+05/15/2026 10:22:00,Software Install / License,High,Tried another device,TKT-1356,Student Services
+05/18/2026 15:49:00,Software Install / License,Low,Checked cables,TKT-1357,IT
+05/19/2026 14:51:00,VPN / Remote Access,High,Restarted computer,TKT-1358,Admissions
+05/19/2026 11:37:00,Access Request (AD/Groups),Medium,Checked cables,TKT-1359,Instruction
+05/21/2026 08:23:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1360,Student Services
+05/21/2026 12:40:00,Hardware - Laptop/Desktop,Medium,Tried another device,TKT-1361,Admissions
+05/21/2026 14:58:00,Password Reset / Account Lockout,High,Tried another device,TKT-1362,Instruction
+05/26/2026 10:59:00,Password Reset / Account Lockout,High,Cleared browser cache,TKT-1363,Marketing
+05/26/2026 14:18:00,Hardware - Laptop/Desktop,Medium,None,TKT-1364,Instruction
+05/27/2026 09:15:00,Peripheral (Monitor/Dock/Keyboard),Low,Unplugged and replugged,TKT-1365,Finance
+05/27/2026 11:04:00,Email / Outlook,Critical,Checked cables,TKT-1366,Student Services
+05/28/2026 14:29:00,Printer / Scanner,Medium,Reinstalled app,TKT-1367,IT
+06/01/2026 15:10:00,Password Reset / Account Lockout,Medium,Unplugged and replugged,TKT-1368,HR
+06/01/2026 10:59:00,Software Install / License,Medium,Tried another device,TKT-1369,Finance
+06/01/2026 11:21:00,Hardware - Laptop/Desktop,Medium,Reset password via self-service,TKT-1370,Operations
+06/01/2026 12:38:00,Network / Wi-Fi,Medium,Restarted computer,TKT-1371,HR
+06/08/2026 16:54:00,Password Reset / Account Lockout,Low,Reset password via self-service,TKT-1372,Student Services
+06/09/2026 08:53:00,Password Reset / Account Lockout,Low,Tried another device,TKT-1373,Operations
+06/09/2026 08:52:00,Password Reset / Account Lockout,High,None,TKT-1374,Marketing
+06/10/2026 15:59:00,Password Reset / Account Lockout,Medium,Unplugged and replugged,TKT-1375,HR
+06/11/2026 15:13:00,Hardware - Laptop/Desktop,Low,Restarted computer,TKT-1376,Student Services
+06/11/2026 12:27:00,Hardware - Laptop/Desktop,Low,Restarted computer,TKT-1377,Admissions
+06/11/2026 08:56:00,Hardware - Laptop/Desktop,Medium,Cleared browser cache,TKT-1378,Student Services
+06/12/2026 10:02:00,Network / Wi-Fi,Low,Unplugged and replugged,TKT-1379,Student Services
+06/15/2026 16:45:00,Printer / Scanner,Low,Reinstalled app,TKT-1380,IT
+06/15/2026 09:29:00,Password Reset / Account Lockout,High,Tried another device,TKT-1381,Operations
+06/15/2026 09:27:00,Email / Outlook,Medium,Cleared browser cache,TKT-1382,Marketing
+06/18/2026 14:56:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1383,Instruction
+06/18/2026 09:59:00,Access Request (AD/Groups),Medium,None,TKT-1384,Operations
+06/19/2026 11:18:00,Software Install / License,Low,Checked Wi-Fi connection,TKT-1385,HR
+06/22/2026 13:20:00,Peripheral (Monitor/Dock/Keyboard),Medium,Checked cables,TKT-1386,Student Services
+06/23/2026 08:40:00,Password Reset / Account Lockout,High,Checked cables,TKT-1387,Student Services
+06/23/2026 11:52:00,Printer / Scanner,Low,Checked cables,TKT-1388,Marketing
+06/24/2026 14:29:00,Hardware - Laptop/Desktop,Medium,Tried another device,TKT-1389,Operations
+06/24/2026 08:49:00,Access Request (AD/Groups),Low,Reinstalled app,TKT-1390,IT
+06/25/2026 08:26:00,Password Reset / Account Lockout,Low,Reinstalled app,TKT-1391,Instruction
+06/26/2026 16:01:00,Peripheral (Monitor/Dock/Keyboard),Low,Reset password via self-service,TKT-1392,Student Services
+06/26/2026 11:52:00,Network / Wi-Fi,Low,Reinstalled app,TKT-1393,Instruction
+06/26/2026 10:14:00,VPN / Remote Access,Medium,Tried another device,TKT-1394,HR
+06/29/2026 15:23:00,Email / Outlook,Low,Cleared browser cache,TKT-1395,Marketing
+06/29/2026 16:32:00,Software Install / License,Low,None,TKT-1396,Admissions
+06/29/2026 11:32:00,Printer / Scanner,High,Checked Wi-Fi connection,TKT-1397,Finance
+06/29/2026 15:28:00,VPN / Remote Access,Low,Tried another device,TKT-1398,Marketing
+06/30/2026 08:05:00,VPN / Remote Access,Low,Checked cables,TKT-1399,Admissions
+06/30/2026 09:52:00,Peripheral (Monitor/Dock/Keyboard),Medium,Reset password via self-service,TKT-1400,Instruction
+06/30/2026 09:11:00,Network / Wi-Fi,Low,Tried another device,TKT-1401,Marketing
+06/30/2026 11:23:00,Email / Outlook,Low,None,TKT-1402,Admissions
+07/02/2026 16:36:00,Password Reset / Account Lockout,Low,None,TKT-1403,Admissions
+07/03/2026 10:28:00,Password Reset / Account Lockout,Medium,Checked cables,TKT-1404,Admissions
+07/03/2026 14:41:00,Printer / Scanner,Medium,Unplugged and replugged,TKT-1405,Admissions
+07/03/2026 14:51:00,Network / Wi-Fi,Medium,Tried another device,TKT-1406,Operations
+07/03/2026 13:34:00,Printer / Scanner,High,Reinstalled app,TKT-1407,Instruction
+07/06/2026 08:27:00,Access Request (AD/Groups),High,Unplugged and replugged,TKT-1408,Student Services
+07/07/2026 12:26:00,Password Reset / Account Lockout,Low,None,TKT-1409,Student Services
+07/07/2026 10:23:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1410,Operations
+07/07/2026 09:31:00,VPN / Remote Access,High,Checked cables,TKT-1411,Marketing
+07/08/2026 08:57:00,Peripheral (Monitor/Dock/Keyboard),Low,Restarted computer,TKT-1412,HR
+07/09/2026 11:22:00,Printer / Scanner,High,None,TKT-1413,HR
+07/09/2026 10:59:00,Peripheral (Monitor/Dock/Keyboard),Medium,Tried another device,TKT-1414,Admissions
+07/09/2026 15:30:00,VPN / Remote Access,High,Unplugged and replugged,TKT-1415,Finance
+07/09/2026 10:25:00,Access Request (AD/Groups),Medium,None,TKT-1416,Admissions
+07/10/2026 14:29:00,Software Install / License,Low,Reinstalled app,TKT-1417,Marketing
+07/10/2026 08:04:00,Hardware - Laptop/Desktop,High,Reinstalled app,TKT-1418,Student Services
+07/10/2026 16:23:00,Access Request (AD/Groups),Critical,None,TKT-1419,Admissions
+07/15/2026 12:43:00,Email / Outlook,Low,Unplugged and replugged,TKT-1420,Marketing
+07/15/2026 09:06:00,Email / Outlook,Low,Reset password via self-service,TKT-1421,Operations
+07/15/2026 12:44:00,Software Install / License,Medium,None,TKT-1422,Student Services
+07/15/2026 10:14:00,Hardware - Laptop/Desktop,Medium,Checked cables,TKT-1423,Marketing
+07/20/2026 09:22:00,Network / Wi-Fi,Medium,Tried another device,TKT-1424,Student Services
+07/21/2026 12:16:00,Network / Wi-Fi,High,Checked cables,TKT-1425,Finance
+07/22/2026 09:01:00,Access Request (AD/Groups),High,Unplugged and replugged,TKT-1426,Instruction
+07/22/2026 13:25:00,Network / Wi-Fi,Low,Tried another device,TKT-1427,Admissions
+07/22/2026 13:36:00,Network / Wi-Fi,Critical,Cleared browser cache,TKT-1428,Student Services
+07/23/2026 15:46:00,Network / Wi-Fi,Critical,Reinstalled app,TKT-1429,Student Services
+07/24/2026 12:10:00,VPN / Remote Access,Low,None,TKT-1430,HR
+07/28/2026 08:01:00,Access Request (AD/Groups),Critical,None,TKT-1431,Finance
+07/28/2026 11:05:00,Access Request (AD/Groups),Medium,Tried another device,TKT-1432,Instruction
+07/29/2026 13:31:00,Access Request (AD/Groups),Medium,None,TKT-1433,Marketing
+07/29/2026 08:22:00,Password Reset / Account Lockout,Medium,None,TKT-1434,Finance
+07/29/2026 14:18:00,Password Reset / Account Lockout,High,Tried another device,TKT-1435,Admissions
+07/29/2026 09:38:00,Hardware - Laptop/Desktop,Medium,None,TKT-1436,IT
+07/31/2026 09:34:00,Access Request (AD/Groups),Medium,None,TKT-1437,Marketing
+08/03/2026 11:05:00,Hardware - Laptop/Desktop,Low,Reset password via self-service,TKT-1438,HR
+08/03/2026 15:37:00,Email / Outlook,Low,Tried another device,TKT-1439,Admissions
+08/03/2026 10:40:00,VPN / Remote Access,Medium,Reset password via self-service,TKT-1440,Finance
+08/03/2026 11:34:00,Printer / Scanner,Low,Unplugged and replugged,TKT-1441,Operations
+08/04/2026 13:38:00,Hardware - Laptop/Desktop,Medium,None,TKT-1442,Finance
+08/04/2026 12:29:00,Password Reset / Account Lockout,Low,None,TKT-1443,HR
+08/05/2026 16:04:00,Hardware - Laptop/Desktop,High,Cleared browser cache,TKT-1444,Admissions
+08/05/2026 13:29:00,Email / Outlook,Low,Checked cables,TKT-1445,Finance
+08/05/2026 15:28:00,Software Install / License,Low,Restarted computer,TKT-1446,Admissions
+08/06/2026 09:59:00,Software Install / License,Low,Cleared browser cache,TKT-1447,Marketing
+08/07/2026 11:21:00,Access Request (AD/Groups),Medium,Unplugged and replugged,TKT-1448,Instruction
+08/07/2026 16:35:00,Hardware - Laptop/Desktop,Medium,None,TKT-1449,Marketing
+08/07/2026 16:43:00,Network / Wi-Fi,Low,Checked Wi-Fi connection,TKT-1450,Marketing
+08/07/2026 15:42:00,Software Install / License,Low,Unplugged and replugged,TKT-1451,Operations
+08/10/2026 12:39:00,Software Install / License,Medium,Reinstalled app,TKT-1452,Finance
+08/10/2026 11:10:00,Printer / Scanner,Medium,Reinstalled app,TKT-1453,HR
+08/11/2026 10:41:00,Peripheral (Monitor/Dock/Keyboard),Low,Restarted computer,TKT-1454,Operations
+08/12/2026 12:38:00,Network / Wi-Fi,Low,Reset password via self-service,TKT-1455,Marketing
+08/12/2026 13:40:00,Printer / Scanner,High,Checked cables,TKT-1456,Finance
+08/13/2026 13:29:00,Hardware - Laptop/Desktop,Medium,Reinstalled app,TKT-1457,Finance
+08/14/2026 15:06:00,Hardware - Laptop/Desktop,Low,Checked cables,TKT-1458,Finance
+08/17/2026 16:10:00,Email / Outlook,Low,Restarted computer,TKT-1459,Finance
+08/17/2026 14:36:00,Access Request (AD/Groups),Medium,Reset password via self-service,TKT-1460,HR
+08/17/2026 09:09:00,Access Request (AD/Groups),Medium,Tried another device,TKT-1461,HR
+08/17/2026 09:42:00,Printer / Scanner,Medium,Cleared browser cache,TKT-1462,IT
+08/18/2026 12:40:00,VPN / Remote Access,Medium,Reinstalled app,TKT-1463,HR
+08/18/2026 10:45:00,Software Install / License,Low,Reinstalled app,TKT-1464,Finance
+08/19/2026 08:59:00,Password Reset / Account Lockout,High,Checked cables,TKT-1465,Marketing
+08/19/2026 10:57:00,Network / Wi-Fi,High,Tried another device,TKT-1466,Admissions
+08/19/2026 10:17:00,Network / Wi-Fi,Low,Tried another device,TKT-1467,HR
+08/20/2026 10:09:00,Software Install / License,Low,Unplugged and replugged,TKT-1468,IT
+08/20/2026 16:44:00,VPN / Remote Access,Low,Cleared browser cache,TKT-1469,Operations
+08/20/2026 13:21:00,Hardware - Laptop/Desktop,Low,Restarted computer,TKT-1470,Student Services
+08/21/2026 13:07:00,Software Install / License,Medium,Unplugged and replugged,TKT-1471,Instruction
+08/24/2026 16:15:00,Password Reset / Account Lockout,High,None,TKT-1472,Admissions
+08/24/2026 16:42:00,Hardware - Laptop/Desktop,Medium,Reset password via self-service,TKT-1473,Admissions
+08/25/2026 14:05:00,Printer / Scanner,Medium,Tried another device,TKT-1474,Instruction
+08/25/2026 16:38:00,Access Request (AD/Groups),Medium,Checked cables,TKT-1475,Instruction
+08/25/2026 14:25:00,Software Install / License,Medium,Reinstalled app,TKT-1476,Instruction
+08/25/2026 09:37:00,Email / Outlook,Low,Unplugged and replugged,TKT-1477,Marketing
+08/26/2026 13:25:00,Password Reset / Account Lockout,High,None,TKT-1478,Marketing
+08/26/2026 15:30:00,Network / Wi-Fi,Medium,Cleared browser cache,TKT-1479,IT
+08/26/2026 10:56:00,Software Install / License,Medium,Reinstalled app,TKT-1480,Student Services
+08/28/2026 12:18:00,Hardware - Laptop/Desktop,Low,Unplugged and replugged,TKT-1481,Operations
+08/31/2026 09:50:00,Access Request (AD/Groups),Low,Restarted computer,TKT-1482,IT
+09/01/2026 16:07:00,Software Install / License,Medium,None,TKT-1483,Admissions
+09/01/2026 10:41:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1484,IT
+09/01/2026 13:03:00,Software Install / License,Medium,Unplugged and replugged,TKT-1485,Marketing
+09/01/2026 08:44:00,Password Reset / Account Lockout,Low,Checked Wi-Fi connection,TKT-1486,Operations
+09/03/2026 16:33:00,Software Install / License,Medium,Cleared browser cache,TKT-1487,HR
+09/03/2026 16:11:00,Printer / Scanner,Low,None,TKT-1488,Marketing
+09/04/2026 12:42:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1489,Admissions
+09/07/2026 15:35:00,Password Reset / Account Lockout,Low,Unplugged and replugged,TKT-1490,Operations
+09/07/2026 08:19:00,Hardware - Laptop/Desktop,Medium,Tried another device,TKT-1491,Student Services
+09/07/2026 11:19:00,Password Reset / Account Lockout,Low,Tried another device,TKT-1492,HR
+09/07/2026 14:58:00,Software Install / License,Low,Cleared browser cache,TKT-1493,Finance
+09/08/2026 15:47:00,VPN / Remote Access,Low,Reset password via self-service,TKT-1494,Student Services
+09/09/2026 13:24:00,Printer / Scanner,Medium,Reset password via self-service,TKT-1495,Operations
+09/09/2026 11:28:00,Peripheral (Monitor/Dock/Keyboard),Low,Checked Wi-Fi connection,TKT-1496,Admissions
+09/09/2026 13:07:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1497,HR
+09/10/2026 14:23:00,Printer / Scanner,Medium,None,TKT-1498,Operations
+09/10/2026 15:56:00,Peripheral (Monitor/Dock/Keyboard),High,Checked cables,TKT-1499,HR
+09/10/2026 13:40:00,Access Request (AD/Groups),Medium,Tried another device,TKT-1500,Student Services
+09/11/2026 09:44:00,Hardware - Laptop/Desktop,Low,Tried another device,TKT-1501,Admissions
+09/11/2026 08:12:00,Password Reset / Account Lockout,Low,None,TKT-1502,Instruction
+09/11/2026 12:19:00,Peripheral (Monitor/Dock/Keyboard),Low,Cleared browser cache,TKT-1503,Finance
+09/11/2026 08:32:00,Hardware - Laptop/Desktop,Low,Unplugged and replugged,TKT-1504,Finance
+09/14/2026 13:43:00,Printer / Scanner,Low,Checked cables,TKT-1505,Marketing
+09/14/2026 12:26:00,Password Reset / Account Lockout,Low,None,TKT-1506,Operations
+09/15/2026 10:10:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1507,Admissions
+09/15/2026 10:57:00,Email / Outlook,Medium,Unplugged and replugged,TKT-1508,Admissions
+09/15/2026 15:03:00,Printer / Scanner,Critical,Restarted computer,TKT-1509,Admissions
+09/15/2026 16:37:00,Printer / Scanner,Medium,Restarted computer,TKT-1510,Student Services
+09/16/2026 16:24:00,Access Request (AD/Groups),Medium,None,TKT-1511,HR
+09/16/2026 16:59:00,VPN / Remote Access,Low,Unplugged and replugged,TKT-1512,HR
+09/16/2026 16:00:00,VPN / Remote Access,Low,None,TKT-1513,Finance
+09/17/2026 08:53:00,Network / Wi-Fi,Low,Checked Wi-Fi connection,TKT-1514,Operations
+09/17/2026 10:29:00,Network / Wi-Fi,Medium,Reset password via self-service,TKT-1515,IT
+09/17/2026 09:01:00,Hardware - Laptop/Desktop,High,Tried another device,TKT-1516,Finance
+09/17/2026 13:33:00,Software Install / License,Medium,Cleared browser cache,TKT-1517,Admissions
+09/18/2026 12:55:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1518,Finance
+09/18/2026 09:05:00,Email / Outlook,Medium,Cleared browser cache,TKT-1519,Student Services
+09/18/2026 15:50:00,Access Request (AD/Groups),High,Unplugged and replugged,TKT-1520,Admissions
+09/21/2026 13:35:00,Email / Outlook,Medium,Reinstalled app,TKT-1521,Admissions
+09/22/2026 14:20:00,VPN / Remote Access,Low,Restarted computer,TKT-1522,Instruction
+09/22/2026 15:57:00,Password Reset / Account Lockout,Low,Unplugged and replugged,TKT-1523,Admissions
+09/28/2026 08:53:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1524,IT
+09/28/2026 14:10:00,Printer / Scanner,Medium,None,TKT-1525,Admissions
+09/28/2026 11:12:00,Printer / Scanner,Medium,Reset password via self-service,TKT-1526,IT
+09/29/2026 11:57:00,Network / Wi-Fi,Medium,Checked Wi-Fi connection,TKT-1527,Admissions
+09/29/2026 09:26:00,Password Reset / Account Lockout,Medium,Reset password via self-service,TKT-1528,Admissions
+09/30/2026 10:22:00,Network / Wi-Fi,Critical,Checked Wi-Fi connection,TKT-1529,Operations
+09/30/2026 15:17:00,Access Request (AD/Groups),High,None,TKT-1530,IT
+09/30/2026 15:45:00,Printer / Scanner,Medium,Reinstalled app,TKT-1531,Marketing
+09/30/2026 15:03:00,Software Install / License,High,None,TKT-1532,Student Services
+10/01/2026 15:36:00,Printer / Scanner,Critical,Checked Wi-Fi connection,TKT-1533,IT
+10/01/2026 14:59:00,Email / Outlook,Medium,Restarted computer,TKT-1534,HR
+10/02/2026 13:09:00,Access Request (AD/Groups),High,Tried another device,TKT-1535,HR
+10/05/2026 14:52:00,Hardware - Laptop/Desktop,High,Reinstalled app,TKT-1536,Operations
+10/05/2026 13:55:00,Email / Outlook,Medium,Checked Wi-Fi connection,TKT-1537,Marketing
+10/05/2026 13:42:00,Hardware - Laptop/Desktop,High,Reinstalled app,TKT-1538,Instruction
+10/06/2026 13:05:00,Hardware - Laptop/Desktop,Medium,Checked Wi-Fi connection,TKT-1539,Student Services
+10/06/2026 08:30:00,Peripheral (Monitor/Dock/Keyboard),Low,Reinstalled app,TKT-1540,Marketing
+10/06/2026 11:43:00,Peripheral (Monitor/Dock/Keyboard),Medium,Restarted computer,TKT-1541,IT
+10/07/2026 16:23:00,Software Install / License,Low,Checked cables,TKT-1542,Admissions
+10/07/2026 10:30:00,Access Request (AD/Groups),Low,Reset password via self-service,TKT-1543,Marketing
+10/07/2026 13:51:00,Email / Outlook,Medium,Checked cables,TKT-1544,Finance
+10/07/2026 13:16:00,Access Request (AD/Groups),Low,Checked Wi-Fi connection,TKT-1545,Finance
+10/08/2026 15:17:00,Printer / Scanner,Medium,Unplugged and replugged,TKT-1546,HR
+10/08/2026 12:28:00,Printer / Scanner,Medium,Unplugged and replugged,TKT-1547,Admissions
+10/12/2026 08:34:00,Access Request (AD/Groups),High,Tried another device,TKT-1548,Instruction
+10/13/2026 11:12:00,Printer / Scanner,Critical,Restarted computer,TKT-1549,Student Services
+10/15/2026 10:09:00,VPN / Remote Access,High,Reinstalled app,TKT-1550,Instruction
+10/15/2026 16:23:00,Peripheral (Monitor/Dock/Keyboard),Low,Checked cables,TKT-1551,Instruction
+10/15/2026 13:45:00,Hardware - Laptop/Desktop,High,Checked cables,TKT-1552,HR
+10/15/2026 13:04:00,Password Reset / Account Lockout,Medium,Unplugged and replugged,TKT-1553,Marketing
+10/16/2026 13:52:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1554,Marketing
+10/16/2026 12:19:00,Access Request (AD/Groups),Medium,None,TKT-1555,Finance
+10/16/2026 11:34:00,Peripheral (Monitor/Dock/Keyboard),Medium,Restarted computer,TKT-1556,Admissions
+10/19/2026 15:25:00,Printer / Scanner,High,Checked Wi-Fi connection,TKT-1557,Finance
+10/19/2026 10:14:00,Password Reset / Account Lockout,Medium,Reset password via self-service,TKT-1558,Marketing
+10/19/2026 16:44:00,Password Reset / Account Lockout,High,Tried another device,TKT-1559,Instruction
+10/20/2026 16:09:00,Password Reset / Account Lockout,Low,None,TKT-1560,Instruction
+10/20/2026 11:33:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1561,HR
+10/20/2026 10:31:00,Network / Wi-Fi,High,Reset password via self-service,TKT-1562,Finance
+10/21/2026 12:05:00,VPN / Remote Access,Low,Checked Wi-Fi connection,TKT-1563,Student Services
+10/21/2026 14:44:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1564,IT
+10/21/2026 12:52:00,Access Request (AD/Groups),High,Restarted computer,TKT-1565,Student Services
+10/22/2026 14:14:00,Password Reset / Account Lockout,Low,Unplugged and replugged,TKT-1566,Student Services
+10/22/2026 10:13:00,VPN / Remote Access,High,None,TKT-1567,Finance
+10/22/2026 13:32:00,Printer / Scanner,Medium,Tried another device,TKT-1568,IT
+10/23/2026 10:59:00,Password Reset / Account Lockout,Low,Restarted computer,TKT-1569,Student Services
+10/23/2026 16:47:00,VPN / Remote Access,High,Reset password via self-service,TKT-1570,Operations
+10/23/2026 11:16:00,Access Request (AD/Groups),Low,Checked cables,TKT-1571,Admissions
+10/23/2026 08:49:00,Password Reset / Account Lockout,Medium,Tried another device,TKT-1572,Operations
+10/26/2026 16:45:00,Peripheral (Monitor/Dock/Keyboard),High,Tried another device,TKT-1573,Instruction
+10/26/2026 09:10:00,Software Install / License,Medium,Checked cables,TKT-1574,HR
+10/27/2026 08:55:00,Email / Outlook,Medium,Restarted computer,TKT-1575,HR
+10/27/2026 08:47:00,Email / Outlook,Low,Cleared browser cache,TKT-1576,Operations
+10/28/2026 13:31:00,Peripheral (Monitor/Dock/Keyboard),High,Reset password via self-service,TKT-1577,Operations
+10/29/2026 12:35:00,Password Reset / Account Lockout,Medium,Checked Wi-Fi connection,TKT-1578,Admissions
+10/29/2026 16:46:00,Password Reset / Account Lockout,Low,Tried another device,TKT-1579,IT
+10/29/2026 08:18:00,Password Reset / Account Lockout,High,Tried another device,TKT-1580,Student Services
+10/29/2026 14:58:00,Software Install / License,High,Checked Wi-Fi connection,TKT-1581,Admissions
+10/30/2026 10:18:00,Password Reset / Account Lockout,Low,Checked Wi-Fi connection,TKT-1582,Student Services
+10/30/2026 09:36:00,Peripheral (Monitor/Dock/Keyboard),High,Reset password via self-service,TKT-1583,HR
+10/30/2026 15:11:00,Network / Wi-Fi,Low,Restarted computer,TKT-1584,Student Services
+11/02/2026 13:11:00,Software Install / License,Low,Reinstalled app,TKT-1585,HR
+11/02/2026 12:40:00,VPN / Remote Access,Medium,Reset password via self-service,TKT-1586,HR
+11/02/2026 12:49:00,Password Reset / Account Lockout,High,None,TKT-1587,Admissions
+11/03/2026 08:01:00,Peripheral (Monitor/Dock/Keyboard),Medium,Checked cables,TKT-1588,Finance
+11/04/2026 14:47:00,Access Request (AD/Groups),High,Restarted computer,TKT-1589,Operations
+11/04/2026 15:41:00,Printer / Scanner,Low,Restarted computer,TKT-1590,Student Services
+11/04/2026 14:47:00,Network / Wi-Fi,High,Unplugged and replugged,TKT-1591,Finance
+11/04/2026 15:35:00,Network / Wi-Fi,Low,Checked Wi-Fi connection,TKT-1592,Operations
+11/06/2026 10:09:00,Password Reset / Account Lockout,Low,Checked cables,TKT-1593,Marketing
+11/06/2026 13:07:00,Email / Outlook,Medium,Unplugged and replugged,TKT-1594,Admissions
+11/06/2026 16:39:00,Peripheral (Monitor/Dock/Keyboard),Low,Tried another device,TKT-1595,IT
+11/10/2026 09:55:00,Printer / Scanner,Low,Reinstalled app,TKT-1596,Student Services
+11/10/2026 11:45:00,Network / Wi-Fi,Medium,Restarted computer,TKT-1597,HR
+11/10/2026 14:09:00,Peripheral (Monitor/Dock/Keyboard),Low,Reset password via self-service,TKT-1598,Marketing
+11/10/2026 15:49:00,Password Reset / Account Lockout,Low,Cleared browser cache,TKT-1599,Student Services
+11/11/2026 11:02:00,Network / Wi-Fi,Low,Checked Wi-Fi connection,TKT-1600,Operations
+11/11/2026 11:23:00,VPN / Remote Access,Medium,Checked Wi-Fi connection,TKT-1601,Finance
+11/11/2026 13:03:00,Password Reset / Account Lockout,Medium,Restarted computer,TKT-1602,Instruction
+11/12/2026 10:58:00,Email / Outlook,High,Reinstalled app,TKT-1603,Finance
+11/12/2026 09:16:00,Password Reset / Account Lockout,Medium,Cleared browser cache,TKT-1604,Instruction
+11/12/2026 10:46:00,Printer / Scanner,Critical,Tried another device,TKT-1605,IT
+11/16/2026 09:15:00,VPN / Remote Access,Medium,Tried another device,TKT-1606,Student Services
+11/16/2026 10:43:00,Network / Wi-Fi,High,Checked cables,TKT-1607,Student Services
+11/16/2026 16:35:00,Email / Outlook,High,Checked Wi-Fi connection,TKT-1608,Marketing
+11/19/2026 15:53:00,Password Reset / Account Lockout,Low,Restarted computer,TKT-1609,IT
+11/19/2026 10:09:00,Peripheral (Monitor/Dock/Keyboard),High,None,TKT-1610,Student Services
+11/23/2026 16:32:00,Peripheral (Monitor/Dock/Keyboard),Medium,Reset password via self-service,TKT-1611,Finance
+11/24/2026 08:36:00,Software Install / License,Low,Reinstalled app,TKT-1612,IT
+11/24/2026 15:32:00,Password Reset / Account Lockout,Critical,Cleared browser cache,TKT-1613,Marketing
+11/24/2026 16:48:00,Printer / Scanner,High,Checked cables,TKT-1614,Marketing
+11/24/2026 08:08:00,Peripheral (Monitor/Dock/Keyboard),High,Checked cables,TKT-1615,Admissions
+11/25/2026 16:28:00,Software Install / License,Medium,Checked Wi-Fi connection,TKT-1616,Operations
+11/25/2026 14:34:00,Printer / Scanner,Low,Cleared browser cache,TKT-1617,HR
+11/25/2026 11:52:00,Hardware - Laptop/Desktop,Medium,None,TKT-1618,Marketing
+11/26/2026 13:09:00,Peripheral (Monitor/Dock/Keyboard),Medium,Unplugged and replugged,TKT-1619,Instruction
+11/26/2026 10:14:00,Password Reset / Account Lockout,Low,Unplugged and replugged,TKT-1620,Admissions
+11/27/2026 10:18:00,Software Install / License,High,Reinstalled app,TKT-1621,Operations
+11/27/2026 11:30:00,Password Reset / Account Lockout,Medium,Cleared browser cache,TKT-1622,Admissions

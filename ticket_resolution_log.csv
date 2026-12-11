@@ -1,0 +1,623 @@
+Ticket ID,Assigned To,Status,Resolved At,First Contact Resolution,Reopened,Resolution Category
+TKT-1001,Tech A,Resolved,09/01/2025 16:20:12,Yes,No,User training
+TKT-1002,Tech D,Resolved,09/01/2025 19:53:36,Yes,No,Fixed
+TKT-1003,Tech B,Resolved,09/02/2025 13:03:12,No,No,Escalated
+TKT-1004,Tech B,Resolved,09/04/2025 13:49:48,Yes,No,Replaced hardware
+TKT-1005,Tech D,Resolved,09/04/2025 22:32:12,No,No,Replaced hardware
+TKT-1006,Tech C,Resolved,09/04/2025 20:22:24,No,No,Config change
+TKT-1007,Tech D,Resolved,09/04/2025 11:29:12,No,No,Escalated
+TKT-1008,Tech B,Resolved,09/05/2025 23:47:12,Yes,No,User training
+TKT-1009,Tech C,Resolved,09/05/2025 11:22:00,No,No,Duplicate
+TKT-1010,Tech D,Resolved,09/05/2025 15:41:36,Yes,No,Config change
+TKT-1011,Tech D,Resolved,09/09/2025 01:13:48,No,Yes,User training
+TKT-1012,Tech A,Resolved,09/09/2025 20:29:36,Yes,No,Fixed
+TKT-1013,Tech C,Resolved,09/09/2025 11:46:00,Yes,No,Escalated
+TKT-1014,Tech C,Resolved,09/09/2025 11:26:12,Yes,No,Duplicate
+TKT-1015,Tech C,Resolved,09/10/2025 18:33:36,No,No,Duplicate
+TKT-1016,Tech B,Resolved,09/10/2025 16:27:00,No,No,Config change
+TKT-1017,Tech C,Resolved,09/11/2025 13:15:24,Yes,No,User training
+TKT-1018,Tech A,Resolved,09/12/2025 13:19:48,Yes,No,User training
+TKT-1019,Tech C,Resolved,09/13/2025 16:30:12,No,No,Fixed
+TKT-1020,Tech D,Resolved,09/15/2025 12:05:36,No,No,Duplicate
+TKT-1021,Tech B,Resolved,09/15/2025 16:42:12,Yes,No,Replaced hardware
+TKT-1022,Tech C,Resolved,09/15/2025 17:25:48,Yes,No,User training
+TKT-1023,Tech B,Resolved,09/16/2025 17:52:48,No,No,Replaced hardware
+TKT-1024,Tech A,Resolved,09/16/2025 10:41:24,Yes,No,Config change
+TKT-1025,Tech B,Resolved,09/16/2025 09:00:24,No,No,Duplicate
+TKT-1026,Tech B,Resolved,09/16/2025 19:16:12,No,No,User training
+TKT-1027,Tech C,Resolved,09/19/2025 00:24:36,No,No,Replaced hardware
+TKT-1028,Tech D,Resolved,09/19/2025 08:38:12,No,No,Config change
+TKT-1029,Tech C,Resolved,09/18/2025 15:56:36,Yes,No,Config change
+TKT-1030,Tech C,Resolved,09/23/2025 15:25:36,Yes,No,User training
+TKT-1031,Tech A,Resolved,09/24/2025 17:14:00,Yes,No,Escalated
+TKT-1032,Tech A,Resolved,09/29/2025 09:14:00,Yes,No,Config change
+TKT-1033,Tech B,Resolved,09/29/2025 12:10:48,Yes,No,Escalated
+TKT-1034,Tech D,Resolved,09/30/2025 19:05:48,Yes,No,Fixed
+TKT-1035,Tech B,Resolved,09/30/2025 19:24:48,Yes,No,Duplicate
+TKT-1036,Tech D,Resolved,09/30/2025 18:25:36,Yes,No,Config change
+TKT-1037,Tech A,Resolved,10/01/2025 09:56:48,No,No,Escalated
+TKT-1038,Tech A,Resolved,10/01/2025 18:09:24,Yes,No,Fixed
+TKT-1039,Tech B,Resolved,10/02/2025 10:06:36,Yes,No,Duplicate
+TKT-1040,Tech D,Resolved,10/02/2025 16:09:12,Yes,No,Duplicate
+TKT-1041,Tech A,Resolved,10/03/2025 16:54:36,Yes,No,Duplicate
+TKT-1042,Tech A,Resolved,10/03/2025 21:14:24,Yes,No,Duplicate
+TKT-1043,Tech D,Resolved,10/03/2025 11:48:24,Yes,No,Fixed
+TKT-1044,Tech B,Resolved,10/03/2025 12:22:24,No,No,Fixed
+TKT-1045,Tech D,Resolved,10/06/2025 10:03:48,Yes,No,Fixed
+TKT-1046,Tech D,Resolved,10/06/2025 15:13:00,Yes,No,Escalated
+TKT-1047,Tech C,Resolved,10/06/2025 13:22:24,Yes,No,Fixed
+TKT-1048,Tech C,Resolved,10/07/2025 19:35:36,Yes,No,User training
+TKT-1049,Tech A,Resolved,10/07/2025 10:25:36,Yes,No,Escalated
+TKT-1050,Tech C,Resolved,10/08/2025 13:39:12,No,No,Replaced hardware
+TKT-1051,Tech D,Resolved,10/08/2025 16:11:24,Yes,No,User training
+TKT-1052,Tech C,Resolved,10/08/2025 13:54:48,Yes,No,Escalated
+TKT-1053,Tech D,Resolved,10/09/2025 18:13:24,Yes,No,Config change
+TKT-1054,Tech A,Resolved,10/09/2025 18:04:00,Yes,No,Escalated
+TKT-1055,Tech C,Resolved,10/10/2025 12:24:12,Yes,No,Fixed
+TKT-1056,Tech D,Resolved,10/13/2025 11:23:00,Yes,No,User training
+TKT-1057,Tech D,Resolved,10/13/2025 09:45:24,Yes,No,Config change
+TKT-1058,Tech A,Resolved,10/13/2025 19:27:48,No,No,Fixed
+TKT-1059,Tech A,Resolved,10/14/2025 19:23:00,Yes,No,Escalated
+TKT-1060,Tech B,Resolved,10/15/2025 15:09:36,No,No,Config change
+TKT-1061,Tech D,Resolved,10/15/2025 15:01:24,No,No,Escalated
+TKT-1062,Tech B,Resolved,10/16/2025 06:55:00,Yes,No,Escalated
+TKT-1063,Tech B,Resolved,10/15/2025 16:29:00,Yes,No,User training
+TKT-1064,Tech D,Resolved,10/16/2025 16:07:24,Yes,No,Duplicate
+TKT-1065,Tech C,Resolved,10/16/2025 16:13:12,Yes,No,User training
+TKT-1066,Tech D,Resolved,10/16/2025 13:00:24,Yes,No,Fixed
+TKT-1067,Tech B,Resolved,10/20/2025 16:18:24,Yes,No,Duplicate
+TKT-1068,Tech C,Resolved,10/20/2025 09:11:36,No,No,Escalated
+TKT-1069,Tech A,Resolved,10/20/2025 13:30:24,Yes,No,Fixed
+TKT-1070,Tech A,Resolved,10/21/2025 16:33:12,Yes,No,Duplicate
+TKT-1071,Tech B,Resolved,10/22/2025 12:21:24,Yes,No,User training
+TKT-1072,Tech A,Resolved,10/22/2025 11:12:36,No,No,Escalated
+TKT-1073,Tech B,Resolved,10/23/2025 16:46:48,Yes,No,Duplicate
+TKT-1074,Tech B,Resolved,10/23/2025 12:07:00,No,No,Replaced hardware
+TKT-1075,Tech A,Resolved,10/23/2025 17:39:36,No,No,Duplicate
+TKT-1076,Tech B,Resolved,10/23/2025 11:41:12,Yes,No,Fixed
+TKT-1077,Tech A,Resolved,10/24/2025 20:54:48,Yes,No,Escalated
+TKT-1078,Tech C,Resolved,10/24/2025 18:28:12,Yes,No,Fixed
+TKT-1079,Tech A,Resolved,10/27/2025 17:24:00,Yes,No,Duplicate
+TKT-1080,Tech C,Resolved,10/28/2025 19:53:36,Yes,No,User training
+TKT-1081,Tech B,Resolved,10/29/2025 14:32:24,Yes,No,User training
+TKT-1082,Tech C,Resolved,10/29/2025 18:22:36,Yes,No,Duplicate
+TKT-1083,Tech B,Resolved,10/29/2025 14:44:36,No,No,Escalated
+TKT-1084,Tech B,Resolved,10/31/2025 07:32:36,Yes,No,Config change
+TKT-1085,Tech A,Resolved,10/31/2025 17:56:12,Yes,No,Replaced hardware
+TKT-1086,Tech C,Resolved,10/31/2025 13:11:36,No,No,Duplicate
+TKT-1087,Tech D,Resolved,10/31/2025 17:15:36,Yes,No,User training
+TKT-1088,Tech A,Resolved,11/03/2025 18:33:24,Yes,No,Fixed
+TKT-1089,Tech A,Resolved,11/04/2025 18:17:12,Yes,No,Fixed
+TKT-1090,Tech C,Resolved,11/05/2025 12:27:00,Yes,No,User training
+TKT-1091,Tech D,Resolved,11/05/2025 16:25:24,Yes,No,Replaced hardware
+TKT-1092,Tech D,Resolved,11/05/2025 15:58:24,No,No,Config change
+TKT-1093,Tech B,Resolved,11/05/2025 13:15:12,No,No,Config change
+TKT-1094,Tech C,Resolved,11/07/2025 13:58:24,Yes,No,Fixed
+TKT-1095,Tech B,Resolved,11/07/2025 09:29:12,Yes,No,User training
+TKT-1096,Tech B,Resolved,11/10/2025 20:55:48,Yes,No,Duplicate
+TKT-1097,Tech D,Resolved,11/10/2025 16:20:24,Yes,No,Replaced hardware
+TKT-1098,Tech A,Resolved,11/10/2025 09:27:36,Yes,No,Fixed
+TKT-1099,Tech D,Resolved,11/10/2025 12:56:24,Yes,No,Config change
+TKT-1100,Tech D,Resolved,11/12/2025 09:08:48,Yes,No,Replaced hardware
+TKT-1101,Tech D,Resolved,11/12/2025 14:18:36,Yes,No,Duplicate
+TKT-1102,Tech C,Resolved,11/13/2025 14:26:24,No,No,Replaced hardware
+TKT-1103,Tech B,Resolved,11/14/2025 18:53:48,No,No,Config change
+TKT-1104,Tech A,Resolved,11/13/2025 17:04:36,Yes,No,Replaced hardware
+TKT-1105,Tech D,Resolved,11/13/2025 13:40:12,No,No,Fixed
+TKT-1106,Tech C,Resolved,11/14/2025 17:53:00,No,No,Escalated
+TKT-1107,Tech A,Resolved,11/17/2025 16:24:24,Yes,No,User training
+TKT-1108,Tech A,Resolved,11/17/2025 10:05:12,Yes,No,Config change
+TKT-1109,Tech B,Resolved,11/18/2025 11:57:12,Yes,No,User training
+TKT-1110,Tech D,Resolved,11/18/2025 17:05:36,No,No,Duplicate
+TKT-1111,Tech C,Resolved,11/19/2025 14:59:12,Yes,No,Escalated
+TKT-1112,Tech A,Resolved,11/19/2025 11:34:36,No,No,Escalated
+TKT-1113,Tech B,Resolved,11/19/2025 16:59:00,Yes,No,Replaced hardware
+TKT-1114,Tech B,Resolved,11/19/2025 14:44:24,No,No,Replaced hardware
+TKT-1115,Tech C,Resolved,11/20/2025 13:07:00,No,No,User training
+TKT-1116,Tech B,Resolved,11/20/2025 19:00:24,No,No,Config change
+TKT-1117,Tech B,Resolved,11/21/2025 23:31:12,No,No,Duplicate
+TKT-1118,Tech B,Resolved,11/21/2025 16:34:00,Yes,No,Escalated
+TKT-1119,Tech A,Resolved,11/24/2025 23:16:24,Yes,No,Fixed
+TKT-1120,Tech D,Resolved,11/25/2025 08:04:48,Yes,No,Config change
+TKT-1121,Tech A,Resolved,11/24/2025 14:42:36,No,No,Duplicate
+TKT-1122,Tech C,Resolved,11/25/2025 13:50:12,Yes,No,Config change
+TKT-1123,Tech B,Resolved,11/25/2025 23:55:24,No,Yes,User training
+TKT-1124,Tech B,Resolved,11/25/2025 19:32:00,Yes,No,Escalated
+TKT-1125,Tech D,Resolved,11/25/2025 18:05:12,Yes,No,User training
+TKT-1126,Tech A,Resolved,11/26/2025 17:00:12,Yes,No,Duplicate
+TKT-1127,Tech B,Resolved,11/26/2025 15:15:48,No,No,Config change
+TKT-1128,Tech D,Resolved,11/26/2025 14:29:36,Yes,No,Duplicate
+TKT-1129,Tech D,Resolved,11/28/2025 10:31:00,Yes,No,Replaced hardware
+TKT-1130,Tech D,Resolved,11/28/2025 12:53:24,Yes,No,Escalated
+TKT-1131,Tech B,Resolved,11/28/2025 10:11:00,Yes,No,Fixed
+TKT-1132,Tech C,Resolved,11/28/2025 12:41:24,No,No,User training
+TKT-1133,Tech C,Resolved,12/01/2025 14:30:48,Yes,No,Replaced hardware
+TKT-1134,Tech A,Resolved,12/01/2025 15:27:48,Yes,No,User training
+TKT-1135,Tech A,Resolved,12/02/2025 18:22:12,Yes,No,Replaced hardware
+TKT-1136,Tech A,Resolved,12/02/2025 11:19:36,Yes,No,Escalated
+TKT-1137,Tech A,Resolved,12/03/2025 13:51:00,No,No,Fixed
+TKT-1138,Tech A,Resolved,12/04/2025 16:44:48,No,No,Duplicate
+TKT-1139,Tech A,Resolved,12/04/2025 10:33:36,No,No,Replaced hardware
+TKT-1140,Tech A,Resolved,12/04/2025 14:40:24,No,No,Escalated
+TKT-1141,Tech C,Resolved,12/05/2025 19:31:24,Yes,No,Duplicate
+TKT-1142,Tech B,Resolved,12/05/2025 16:36:36,Yes,No,Replaced hardware
+TKT-1143,Tech C,Resolved,12/05/2025 12:53:36,No,No,Escalated
+TKT-1144,Tech B,Resolved,12/05/2025 20:49:00,Yes,No,User training
+TKT-1145,Tech A,Resolved,12/08/2025 14:57:48,Yes,No,Escalated
+TKT-1146,Tech D,Resolved,12/08/2025 11:17:24,Yes,No,Replaced hardware
+TKT-1147,Tech A,Resolved,12/08/2025 13:07:24,Yes,No,User training
+TKT-1148,Tech D,Resolved,12/09/2025 21:37:48,No,No,Config change
+TKT-1149,Tech B,Resolved,12/09/2025 12:54:24,Yes,No,Replaced hardware
+TKT-1150,Tech C,Resolved,12/09/2025 14:33:48,Yes,No,Escalated
+TKT-1151,Tech D,Resolved,12/10/2025 12:08:36,Yes,No,Config change
+TKT-1152,Tech A,Resolved,12/10/2025 13:16:24,Yes,No,Config change
+TKT-1153,Tech B,Resolved,12/10/2025 18:55:48,Yes,No,Duplicate
+TKT-1154,Tech B,Resolved,12/10/2025 17:06:12,Yes,No,Replaced hardware
+TKT-1155,Tech B,Resolved,12/12/2025 16:37:36,No,Yes,Escalated
+TKT-1156,Tech C,Resolved,12/12/2025 13:45:48,Yes,No,User training
+TKT-1157,Tech B,Resolved,12/15/2025 11:18:48,Yes,No,Fixed
+TKT-1158,Tech C,Resolved,12/15/2025 14:54:48,Yes,No,Escalated
+TKT-1159,Tech B,Resolved,12/15/2025 15:56:00,Yes,No,User training
+TKT-1160,Tech C,Resolved,12/16/2025 15:22:48,Yes,No,User training
+TKT-1161,Tech B,Resolved,12/17/2025 09:05:12,Yes,No,Escalated
+TKT-1162,Tech C,Resolved,12/17/2025 14:37:36,Yes,No,Replaced hardware
+TKT-1163,Tech B,Resolved,12/17/2025 16:50:48,No,No,Config change
+TKT-1164,Tech D,Resolved,12/22/2025 13:42:12,Yes,No,Duplicate
+TKT-1165,Tech C,Resolved,12/22/2025 16:05:12,No,No,Replaced hardware
+TKT-1166,Tech D,Resolved,12/22/2025 14:42:00,Yes,No,Config change
+TKT-1167,Tech D,Resolved,12/22/2025 12:28:00,Yes,No,Config change
+TKT-1168,Tech A,Resolved,12/24/2025 13:13:48,Yes,No,Fixed
+TKT-1169,Tech A,Resolved,12/24/2025 11:45:24,Yes,No,Duplicate
+TKT-1170,Tech B,Resolved,12/24/2025 16:14:00,Yes,No,Replaced hardware
+TKT-1171,Tech A,Resolved,12/24/2025 15:28:36,Yes,No,User training
+TKT-1172,Tech D,Resolved,12/27/2025 05:28:00,No,No,Duplicate
+TKT-1173,Tech D,Resolved,12/26/2025 12:32:00,Yes,No,User training
+TKT-1174,Tech A,Resolved,12/29/2025 14:00:12,Yes,No,Escalated
+TKT-1175,Tech C,Resolved,12/29/2025 12:21:48,Yes,No,Fixed
+TKT-1176,Tech C,Resolved,12/29/2025 12:07:00,Yes,No,Escalated
+TKT-1177,Tech C,Resolved,12/30/2025 14:03:36,Yes,No,Config change
+TKT-1178,Tech C,Resolved,12/31/2025 17:03:12,No,Yes,Replaced hardware
+TKT-1179,Tech A,Resolved,01/01/2026 03:49:48,Yes,No,Replaced hardware
+TKT-1180,Tech B,Resolved,12/31/2025 15:06:48,No,No,Duplicate
+TKT-1181,Tech D,Resolved,01/01/2026 14:50:00,No,No,Escalated
+TKT-1182,Tech D,Resolved,01/02/2026 16:35:24,Yes,No,Duplicate
+TKT-1183,Tech C,Resolved,01/06/2026 05:31:36,Yes,No,Replaced hardware
+TKT-1184,Tech A,Resolved,01/05/2026 13:12:36,No,No,Fixed
+TKT-1185,Tech D,Resolved,01/05/2026 17:00:12,Yes,No,User training
+TKT-1186,Tech D,Resolved,01/06/2026 16:03:12,Yes,No,Duplicate
+TKT-1187,Tech A,Resolved,01/06/2026 12:26:24,No,No,Replaced hardware
+TKT-1188,Tech D,Resolved,01/06/2026 11:52:36,Yes,No,Duplicate
+TKT-1189,Tech A,Resolved,01/07/2026 12:10:24,No,No,Duplicate
+TKT-1190,Tech D,Resolved,01/08/2026 08:56:12,Yes,No,Config change
+TKT-1191,Tech A,Resolved,01/08/2026 17:48:24,Yes,No,Fixed
+TKT-1192,Tech B,Resolved,01/08/2026 17:13:00,Yes,No,Fixed
+TKT-1193,Tech D,Resolved,01/09/2026 10:07:00,Yes,No,Config change
+TKT-1194,Tech B,Resolved,01/09/2026 10:12:24,Yes,No,Escalated
+TKT-1195,Tech D,Resolved,01/14/2026 02:24:00,Yes,No,Duplicate
+TKT-1196,Tech C,Resolved,01/13/2026 13:36:36,No,No,Fixed
+TKT-1197,Tech D,Resolved,01/13/2026 14:56:48,No,No,Escalated
+TKT-1198,Tech B,Resolved,01/14/2026 21:01:36,Yes,No,Config change
+TKT-1199,Tech C,Resolved,01/14/2026 13:06:12,No,No,User training
+TKT-1200,Tech A,Resolved,01/15/2026 14:05:36,No,No,Duplicate
+TKT-1201,Tech B,Resolved,01/15/2026 14:40:12,Yes,No,Replaced hardware
+TKT-1202,Tech C,Resolved,01/15/2026 18:39:36,No,No,Replaced hardware
+TKT-1203,Tech D,Resolved,01/15/2026 14:36:24,Yes,No,Fixed
+TKT-1204,Tech A,Resolved,01/16/2026 16:33:00,No,No,User training
+TKT-1205,Tech B,Resolved,01/16/2026 12:34:36,Yes,No,Config change
+TKT-1206,Tech A,Resolved,01/16/2026 19:53:36,No,No,Replaced hardware
+TKT-1207,Tech C,Resolved,01/21/2026 12:10:00,No,No,Duplicate
+TKT-1208,Tech B,Resolved,01/21/2026 18:14:12,No,No,Fixed
+TKT-1209,Tech D,Resolved,01/22/2026 16:55:00,No,No,Duplicate
+TKT-1210,Tech B,Resolved,01/22/2026 14:49:12,Yes,No,Config change
+TKT-1211,Tech D,Resolved,01/22/2026 13:05:24,No,No,Replaced hardware
+TKT-1212,Tech C,Resolved,01/22/2026 14:27:36,Yes,No,User training
+TKT-1213,Tech B,Resolved,01/26/2026 16:34:24,Yes,No,Config change
+TKT-1214,Tech C,Resolved,01/27/2026 12:58:00,Yes,No,Replaced hardware
+TKT-1215,Tech B,Resolved,01/27/2026 12:31:36,Yes,No,Escalated
+TKT-1216,Tech D,Resolved,01/28/2026 13:38:48,Yes,No,User training
+TKT-1217,Tech A,Resolved,01/29/2026 10:07:36,Yes,No,User training
+TKT-1218,Tech D,Resolved,01/30/2026 08:13:24,Yes,No,Escalated
+TKT-1219,Tech C,Resolved,01/30/2026 12:02:24,Yes,No,Config change
+TKT-1220,Tech D,Resolved,01/30/2026 11:58:24,No,No,Escalated
+TKT-1221,Tech C,Resolved,02/02/2026 15:37:48,No,No,Config change
+TKT-1222,Tech A,Resolved,02/02/2026 13:07:48,No,No,Replaced hardware
+TKT-1223,Tech A,Resolved,02/02/2026 13:59:12,No,No,User training
+TKT-1224,Tech B,Resolved,02/04/2026 17:25:12,Yes,No,Config change
+TKT-1225,Tech B,Resolved,02/04/2026 17:16:00,Yes,No,User training
+TKT-1226,Tech A,Resolved,02/04/2026 16:31:00,Yes,No,Escalated
+TKT-1227,Tech B,Resolved,02/06/2026 14:46:24,No,No,Escalated
+TKT-1228,Tech D,Resolved,02/09/2026 15:40:12,Yes,No,Replaced hardware
+TKT-1229,Tech A,Resolved,02/09/2026 14:30:12,Yes,No,Fixed
+TKT-1230,Tech A,Resolved,02/11/2026 15:14:00,Yes,No,Escalated
+TKT-1231,Tech D,Resolved,02/12/2026 12:48:48,Yes,No,User training
+TKT-1232,Tech B,Resolved,02/12/2026 16:17:48,No,No,Duplicate
+TKT-1233,Tech A,Resolved,02/14/2026 03:20:00,No,No,Replaced hardware
+TKT-1234,Tech B,Resolved,02/16/2026 19:39:12,No,No,Escalated
+TKT-1235,Tech B,Resolved,02/16/2026 18:55:12,No,No,Replaced hardware
+TKT-1236,Tech A,Resolved,02/16/2026 19:47:00,Yes,No,Replaced hardware
+TKT-1237,Tech D,Resolved,02/17/2026 21:12:36,Yes,No,Escalated
+TKT-1238,Tech B,Resolved,02/17/2026 10:53:24,Yes,No,Duplicate
+TKT-1239,Tech B,Resolved,02/19/2026 03:19:48,No,No,Duplicate
+TKT-1240,Tech C,Resolved,02/18/2026 09:07:00,Yes,No,Fixed
+TKT-1241,Tech D,Resolved,02/19/2026 15:25:12,Yes,No,Fixed
+TKT-1242,Tech D,Resolved,02/23/2026 17:25:36,No,No,Config change
+TKT-1243,Tech C,Resolved,02/23/2026 11:49:00,No,No,User training
+TKT-1244,Tech C,Resolved,02/23/2026 13:34:00,No,No,Duplicate
+TKT-1245,Tech A,Resolved,02/23/2026 16:18:48,Yes,No,Config change
+TKT-1246,Tech B,Resolved,02/24/2026 14:31:24,Yes,No,Fixed
+TKT-1247,Tech D,Resolved,02/24/2026 11:31:12,Yes,No,User training
+TKT-1248,Tech D,Resolved,02/24/2026 19:36:12,Yes,No,User training
+TKT-1249,Tech B,Resolved,02/25/2026 13:19:36,Yes,No,Escalated
+TKT-1250,Tech B,Resolved,02/25/2026 13:53:00,Yes,No,Escalated
+TKT-1251,Tech A,Resolved,02/26/2026 08:50:36,Yes,No,Replaced hardware
+TKT-1252,Tech D,Resolved,02/26/2026 15:48:48,Yes,No,Fixed
+TKT-1253,Tech B,Resolved,02/26/2026 15:31:36,Yes,No,Config change
+TKT-1254,Tech B,Resolved,02/27/2026 15:58:24,Yes,No,Duplicate
+TKT-1255,Tech A,Resolved,02/27/2026 18:18:24,Yes,No,Duplicate
+TKT-1256,Tech B,Resolved,02/27/2026 17:39:12,Yes,No,User training
+TKT-1257,Tech D,Resolved,02/27/2026 14:36:12,Yes,No,Replaced hardware
+TKT-1258,Tech C,Resolved,03/02/2026 12:05:48,Yes,No,User training
+TKT-1259,Tech A,Resolved,03/03/2026 16:44:48,Yes,No,User training
+TKT-1260,Tech D,Resolved,03/03/2026 14:08:36,No,No,Config change
+TKT-1261,Tech D,Resolved,03/03/2026 19:19:48,No,No,Replaced hardware
+TKT-1262,Tech A,Resolved,03/03/2026 10:08:36,Yes,No,Escalated
+TKT-1263,Tech B,Resolved,03/04/2026 19:16:12,Yes,No,Config change
+TKT-1264,Tech B,Resolved,03/04/2026 14:42:36,Yes,No,Fixed
+TKT-1265,Tech D,Resolved,03/05/2026 17:14:12,Yes,No,Fixed
+TKT-1266,Tech C,Resolved,03/05/2026 22:04:12,Yes,No,User training
+TKT-1267,Tech C,Resolved,03/05/2026 15:36:24,No,No,Fixed
+TKT-1268,Tech A,Resolved,03/05/2026 14:20:24,No,No,Fixed
+TKT-1269,Tech A,Resolved,03/06/2026 17:30:48,Yes,No,Duplicate
+TKT-1270,Tech A,Resolved,03/06/2026 15:33:48,Yes,No,Replaced hardware
+TKT-1271,Tech B,Resolved,03/06/2026 16:46:12,No,No,Duplicate
+TKT-1272,Tech C,Resolved,03/06/2026 17:01:00,No,Yes,Config change
+TKT-1273,Tech B,Resolved,03/09/2026 14:47:36,Yes,No,User training
+TKT-1274,Tech D,Resolved,03/09/2026 12:36:48,Yes,No,Duplicate
+TKT-1275,Tech A,Resolved,03/11/2026 03:03:24,Yes,No,User training
+TKT-1276,Tech D,Resolved,03/10/2026 09:13:48,No,No,User training
+TKT-1277,Tech A,Resolved,03/10/2026 15:33:24,Yes,No,Config change
+TKT-1278,Tech B,Resolved,03/11/2026 11:19:12,Yes,No,Config change
+TKT-1279,Tech D,Resolved,03/11/2026 10:22:48,Yes,No,Replaced hardware
+TKT-1280,Tech B,Resolved,03/11/2026 12:26:12,No,No,Escalated
+TKT-1281,Tech C,Resolved,03/12/2026 18:59:00,Yes,No,Replaced hardware
+TKT-1282,Tech C,Resolved,03/12/2026 14:26:48,Yes,No,Fixed
+TKT-1283,Tech A,Resolved,03/13/2026 17:41:12,Yes,No,Replaced hardware
+TKT-1284,Tech A,Resolved,03/17/2026 01:55:12,No,Yes,Fixed
+TKT-1285,Tech C,Resolved,03/16/2026 13:58:00,Yes,No,Replaced hardware
+TKT-1286,Tech D,Resolved,03/16/2026 09:31:24,Yes,No,User training
+TKT-1287,Tech B,Resolved,03/20/2026 11:12:36,Yes,No,Duplicate
+TKT-1288,Tech A,Resolved,03/20/2026 17:47:36,Yes,No,Escalated
+TKT-1289,Tech B,Resolved,03/20/2026 18:54:24,No,No,Duplicate
+TKT-1290,Tech B,Resolved,03/20/2026 14:17:48,No,No,Fixed
+TKT-1291,Tech B,Resolved,03/23/2026 08:44:12,Yes,No,Replaced hardware
+TKT-1292,Tech D,Resolved,03/24/2026 10:28:48,No,No,Config change
+TKT-1293,Tech B,Resolved,03/25/2026 15:22:36,Yes,No,Replaced hardware
+TKT-1294,Tech A,Resolved,03/26/2026 13:33:48,No,No,Replaced hardware
+TKT-1295,Tech D,Resolved,03/27/2026 03:29:36,No,No,Replaced hardware
+TKT-1296,Tech A,Resolved,03/27/2026 09:23:24,No,No,Fixed
+TKT-1297,Tech A,Resolved,03/27/2026 14:12:36,No,No,User training
+TKT-1298,Tech D,Resolved,03/30/2026 14:16:24,No,No,Escalated
+TKT-1299,Tech B,Resolved,03/30/2026 08:36:24,Yes,No,Fixed
+TKT-1300,Tech B,Resolved,03/30/2026 11:11:24,No,No,Duplicate
+TKT-1301,Tech D,Resolved,04/01/2026 13:39:24,No,No,Escalated
+TKT-1302,Tech B,Resolved,04/01/2026 17:25:24,No,No,User training
+TKT-1303,Tech C,Resolved,04/01/2026 18:42:00,No,No,Duplicate
+TKT-1304,Tech A,Resolved,04/02/2026 15:44:48,Yes,No,Duplicate
+TKT-1305,Tech B,Resolved,04/02/2026 10:43:12,Yes,No,Duplicate
+TKT-1306,Tech A,Resolved,04/02/2026 14:04:48,Yes,No,User training
+TKT-1307,Tech D,Resolved,04/03/2026 17:11:36,Yes,No,User training
+TKT-1308,Tech A,Resolved,04/06/2026 21:44:24,Yes,No,Replaced hardware
+TKT-1309,Tech D,Resolved,04/06/2026 23:24:24,No,No,Replaced hardware
+TKT-1310,Tech B,Resolved,04/07/2026 14:43:48,No,No,Config change
+TKT-1311,Tech D,Resolved,04/07/2026 11:44:12,No,No,Fixed
+TKT-1312,Tech C,Resolved,04/07/2026 16:27:00,Yes,No,Escalated
+TKT-1313,Tech B,Resolved,04/07/2026 18:11:24,No,No,Duplicate
+TKT-1314,Tech B,Resolved,04/09/2026 15:55:36,Yes,No,Config change
+TKT-1315,Tech B,Resolved,04/09/2026 17:24:24,Yes,No,Config change
+TKT-1316,Tech D,Resolved,04/09/2026 12:40:12,No,No,Escalated
+TKT-1317,Tech B,Resolved,04/10/2026 20:01:48,No,No,Escalated
+TKT-1318,Tech A,Resolved,04/14/2026 10:46:24,Yes,No,User training
+TKT-1319,Tech B,Resolved,04/14/2026 10:00:36,No,No,Replaced hardware
+TKT-1320,Tech C,Resolved,04/15/2026 11:43:00,Yes,No,Duplicate
+TKT-1321,Tech C,Resolved,04/15/2026 18:07:48,Yes,No,Config change
+TKT-1322,Tech B,Resolved,04/15/2026 15:10:00,Yes,No,Fixed
+TKT-1323,Tech B,Resolved,04/16/2026 02:57:36,No,No,Config change
+TKT-1324,Tech C,Resolved,04/16/2026 09:35:12,No,No,Config change
+TKT-1325,Tech A,Resolved,04/16/2026 13:57:12,No,No,Escalated
+TKT-1326,Tech A,Resolved,04/20/2026 17:18:12,Yes,No,Config change
+TKT-1327,Tech D,Resolved,04/22/2026 06:45:12,No,No,Replaced hardware
+TKT-1328,Tech A,Resolved,04/21/2026 15:04:36,Yes,No,Escalated
+TKT-1329,Tech B,Resolved,04/21/2026 20:59:48,No,No,User training
+TKT-1330,Tech D,Resolved,04/21/2026 16:27:36,No,No,Duplicate
+TKT-1331,Tech B,Resolved,04/23/2026 00:26:36,No,Yes,Duplicate
+TKT-1332,Tech D,Resolved,04/22/2026 13:33:48,No,No,Escalated
+TKT-1333,Tech C,Resolved,04/22/2026 16:19:36,Yes,No,Fixed
+TKT-1334,Tech A,Resolved,04/23/2026 08:54:12,Yes,No,Duplicate
+TKT-1335,Tech D,Resolved,04/23/2026 13:23:24,Yes,No,Replaced hardware
+TKT-1336,Tech A,Resolved,04/23/2026 11:59:36,Yes,No,Fixed
+TKT-1337,Tech C,Resolved,04/23/2026 10:36:24,Yes,No,Replaced hardware
+TKT-1338,Tech A,Resolved,05/02/2026 16:28:12,Yes,No,Replaced hardware
+TKT-1339,Tech D,Resolved,05/01/2026 14:22:48,Yes,No,Config change
+TKT-1340,Tech C,Resolved,05/01/2026 13:52:12,Yes,No,Escalated
+TKT-1341,Tech A,Resolved,05/01/2026 12:34:00,Yes,No,Config change
+TKT-1342,Tech C,Resolved,05/05/2026 12:16:00,Yes,No,User training
+TKT-1343,Tech C,Resolved,05/05/2026 13:57:36,No,No,Fixed
+TKT-1344,Tech A,Resolved,05/05/2026 12:46:00,Yes,No,Duplicate
+TKT-1345,Tech D,Resolved,05/07/2026 10:59:48,Yes,No,Replaced hardware
+TKT-1346,Tech B,Resolved,05/08/2026 08:36:48,Yes,No,Fixed
+TKT-1347,Tech B,Resolved,05/07/2026 10:10:36,No,No,Fixed
+TKT-1348,Tech A,Resolved,05/07/2026 09:40:36,Yes,No,Escalated
+TKT-1349,Tech B,Resolved,05/08/2026 13:04:12,No,No,Escalated
+TKT-1350,Tech C,Resolved,05/11/2026 13:09:00,Yes,No,Fixed
+TKT-1351,Tech D,Resolved,05/11/2026 12:16:00,No,No,User training
+TKT-1352,Tech B,Resolved,05/11/2026 12:56:00,Yes,No,User training
+TKT-1353,Tech C,Resolved,05/12/2026 15:21:24,Yes,No,Replaced hardware
+TKT-1354,Tech C,Resolved,05/15/2026 20:08:24,Yes,No,Fixed
+TKT-1355,Tech A,Resolved,05/15/2026 16:20:12,Yes,No,Config change
+TKT-1356,Tech A,Resolved,05/15/2026 11:05:48,Yes,No,Escalated
+TKT-1357,Tech C,Resolved,05/19/2026 03:20:12,No,No,Duplicate
+TKT-1358,Tech C,Resolved,05/19/2026 15:30:00,Yes,No,Config change
+TKT-1359,Tech B,Resolved,05/19/2026 19:52:36,No,No,Escalated
+TKT-1360,Tech D,Resolved,05/21/2026 08:53:36,Yes,No,Replaced hardware
+TKT-1361,Tech D,Resolved,05/21/2026 15:10:36,Yes,No,Replaced hardware
+TKT-1362,Tech A,Resolved,05/21/2026 15:28:36,No,No,User training
+TKT-1363,Tech A,Resolved,05/26/2026 11:17:00,No,No,User training
+TKT-1364,Tech B,Resolved,05/26/2026 20:57:00,No,No,User training
+TKT-1365,Tech C,Resolved,05/27/2026 11:38:24,No,No,Duplicate
+TKT-1366,Tech B,Resolved,05/27/2026 12:18:24,Yes,No,Duplicate
+TKT-1367,Tech C,Resolved,05/28/2026 15:36:48,Yes,No,Fixed
+TKT-1368,Tech C,Resolved,06/01/2026 17:23:48,Yes,No,Escalated
+TKT-1369,Tech B,Resolved,06/01/2026 14:26:36,No,No,Duplicate
+TKT-1370,Tech A,Resolved,06/01/2026 16:27:00,No,Yes,Config change
+TKT-1371,Tech B,Resolved,06/01/2026 14:42:48,Yes,No,Fixed
+TKT-1372,Tech A,Resolved,06/08/2026 17:25:48,Yes,No,Fixed
+TKT-1373,Tech D,Resolved,06/09/2026 11:12:48,Yes,No,Replaced hardware
+TKT-1374,Tech A,Resolved,06/09/2026 09:03:24,Yes,No,Config change
+TKT-1375,Tech B,Resolved,06/10/2026 16:25:24,Yes,No,Fixed
+TKT-1376,Tech B,Resolved,06/11/2026 21:12:24,No,No,Replaced hardware
+TKT-1377,Tech C,Resolved,06/11/2026 14:43:48,No,No,User training
+TKT-1378,Tech B,Resolved,06/11/2026 13:05:00,Yes,No,Duplicate
+TKT-1379,Tech A,Resolved,06/12/2026 15:38:36,Yes,No,Config change
+TKT-1380,Tech C,Resolved,06/15/2026 19:03:00,Yes,No,Config change
+TKT-1381,Tech A,Resolved,06/15/2026 09:42:12,Yes,No,Duplicate
+TKT-1382,Tech B,Resolved,06/15/2026 12:39:00,Yes,No,Config change
+TKT-1383,Tech C,Resolved,06/18/2026 15:08:00,Yes,No,Fixed
+TKT-1384,Tech D,Resolved,06/18/2026 12:20:36,No,No,User training
+TKT-1385,Tech D,Resolved,06/19/2026 16:15:00,Yes,No,Duplicate
+TKT-1386,Tech B,Resolved,06/22/2026 16:23:36,Yes,No,Config change
+TKT-1387,Tech C,Resolved,06/23/2026 08:49:00,Yes,No,User training
+TKT-1388,Tech B,Resolved,06/23/2026 21:11:48,Yes,No,Replaced hardware
+TKT-1389,Tech B,Resolved,06/24/2026 16:30:12,No,Yes,Escalated
+TKT-1390,Tech C,Resolved,06/24/2026 16:18:24,No,No,Escalated
+TKT-1391,Tech D,Resolved,06/25/2026 09:21:12,Yes,No,Escalated
+TKT-1392,Tech A,Resolved,06/26/2026 22:14:48,No,No,User training
+TKT-1393,Tech A,Resolved,06/26/2026 21:37:36,No,No,User training
+TKT-1394,Tech B,Resolved,06/26/2026 11:59:36,No,No,Duplicate
+TKT-1395,Tech C,Resolved,06/29/2026 19:03:12,Yes,No,Config change
+TKT-1396,Tech A,Resolved,06/30/2026 02:24:48,No,No,Config change
+TKT-1397,Tech D,Resolved,06/29/2026 16:47:00,No,No,Replaced hardware
+TKT-1398,Tech D,Resolved,06/29/2026 18:17:48,Yes,No,Replaced hardware
+TKT-1399,Tech B,Resolved,06/30/2026 10:38:00,No,No,Replaced hardware
+TKT-1400,Tech D,Resolved,06/30/2026 14:54:24,Yes,No,Fixed
+TKT-1401,Tech C,Resolved,06/30/2026 12:53:00,Yes,No,User training
+TKT-1402,Tech B,Resolved,06/30/2026 12:47:36,Yes,No,User training
+TKT-1403,Tech C,Resolved,07/02/2026 17:12:36,No,No,User training
+TKT-1404,Tech D,Resolved,07/03/2026 11:29:12,Yes,No,Escalated
+TKT-1405,Tech D,Resolved,07/03/2026 20:15:12,Yes,No,Escalated
+TKT-1406,Tech B,Resolved,07/03/2026 18:29:24,No,No,Duplicate
+TKT-1407,Tech C,Resolved,07/03/2026 15:24:24,No,No,Fixed
+TKT-1408,Tech C,Resolved,07/06/2026 11:10:12,No,Yes,Duplicate
+TKT-1409,Tech D,Resolved,07/07/2026 13:40:24,Yes,No,Fixed
+TKT-1410,Tech A,Resolved,07/07/2026 10:44:00,Yes,No,Replaced hardware
+TKT-1411,Tech B,Resolved,07/07/2026 09:49:00,No,No,Config change
+TKT-1412,Tech B,Resolved,07/08/2026 13:43:12,Yes,No,Replaced hardware
+TKT-1413,Tech D,Resolved,07/09/2026 12:12:24,Yes,No,Fixed
+TKT-1414,Tech D,Resolved,07/09/2026 17:24:12,Yes,No,Config change
+TKT-1415,Tech B,Resolved,07/09/2026 16:19:48,No,No,Fixed
+TKT-1416,Tech A,Resolved,07/09/2026 11:58:36,No,No,Escalated
+TKT-1417,Tech D,Resolved,07/11/2026 14:53:36,Yes,No,Replaced hardware
+TKT-1418,Tech D,Resolved,07/10/2026 13:22:36,No,No,Escalated
+TKT-1419,Tech D,Resolved,07/10/2026 19:30:48,No,No,Duplicate
+TKT-1420,Tech A,Resolved,07/15/2026 13:29:12,Yes,No,User training
+TKT-1421,Tech D,Resolved,07/15/2026 12:02:24,Yes,No,Config change
+TKT-1422,Tech B,Resolved,07/15/2026 21:00:48,No,Yes,Duplicate
+TKT-1423,Tech A,Resolved,07/15/2026 13:34:24,Yes,No,Fixed
+TKT-1424,Tech B,Resolved,07/20/2026 16:32:48,No,No,Replaced hardware
+TKT-1425,Tech B,Resolved,07/21/2026 13:02:12,No,No,Fixed
+TKT-1426,Tech C,Resolved,07/22/2026 11:52:36,Yes,No,Replaced hardware
+TKT-1427,Tech A,Resolved,07/23/2026 01:15:24,No,No,Config change
+TKT-1428,Tech A,Resolved,07/22/2026 14:15:36,Yes,No,Escalated
+TKT-1429,Tech B,Resolved,07/23/2026 16:25:00,Yes,No,Escalated
+TKT-1430,Tech B,Resolved,07/24/2026 13:20:12,Yes,No,Duplicate
+TKT-1431,Tech D,Resolved,07/28/2026 08:46:00,No,No,Escalated
+TKT-1432,Tech A,Resolved,07/28/2026 20:27:48,Yes,No,Escalated
+TKT-1433,Tech C,Resolved,07/29/2026 20:51:24,No,No,Config change
+TKT-1434,Tech C,Resolved,07/29/2026 08:58:36,Yes,No,Config change
+TKT-1435,Tech A,Resolved,07/29/2026 14:27:00,Yes,No,Replaced hardware
+TKT-1436,Tech B,Resolved,07/29/2026 14:39:48,No,No,Replaced hardware
+TKT-1437,Tech A,Resolved,07/31/2026 11:43:36,Yes,No,User training
+TKT-1438,Tech A,Resolved,08/03/2026 15:36:48,Yes,No,User training
+TKT-1439,Tech D,Resolved,08/03/2026 16:58:36,No,No,Replaced hardware
+TKT-1440,Tech B,Resolved,08/03/2026 12:11:12,Yes,No,Config change
+TKT-1441,Tech C,Resolved,08/03/2026 14:19:00,Yes,No,Escalated
+TKT-1442,Tech A,Resolved,08/04/2026 16:47:00,Yes,No,Fixed
+TKT-1443,Tech D,Resolved,08/04/2026 13:07:24,Yes,No,Config change
+TKT-1444,Tech A,Resolved,08/05/2026 19:35:12,No,No,Duplicate
+TKT-1445,Tech C,Resolved,08/05/2026 16:14:00,Yes,No,User training
+TKT-1446,Tech B,Resolved,08/05/2026 17:53:48,Yes,No,Duplicate
+TKT-1447,Tech C,Resolved,08/06/2026 12:42:48,No,No,Duplicate
+TKT-1448,Tech B,Resolved,08/07/2026 18:11:24,Yes,No,Config change
+TKT-1449,Tech D,Resolved,08/08/2026 00:13:24,No,No,Escalated
+TKT-1450,Tech D,Resolved,08/07/2026 19:52:00,No,No,Escalated
+TKT-1451,Tech B,Resolved,08/07/2026 18:55:12,No,No,User training
+TKT-1452,Tech C,Resolved,08/10/2026 16:00:36,No,No,Replaced hardware
+TKT-1453,Tech B,Resolved,08/10/2026 12:35:48,No,No,Escalated
+TKT-1454,Tech B,Resolved,08/11/2026 11:42:12,No,No,Replaced hardware
+TKT-1455,Tech A,Resolved,08/13/2026 01:11:00,Yes,No,Duplicate
+TKT-1456,Tech A,Resolved,08/12/2026 14:11:12,No,No,Replaced hardware
+TKT-1457,Tech D,Resolved,08/13/2026 20:18:12,Yes,No,Fixed
+TKT-1458,Tech A,Resolved,08/14/2026 19:39:00,Yes,No,Config change
+TKT-1459,Tech B,Resolved,08/17/2026 18:55:36,Yes,No,Config change
+TKT-1460,Tech C,Resolved,08/18/2026 07:45:00,No,No,User training
+TKT-1461,Tech C,Resolved,08/17/2026 12:56:24,No,No,Config change
+TKT-1462,Tech D,Resolved,08/17/2026 10:21:36,Yes,No,Escalated
+TKT-1463,Tech B,Resolved,08/18/2026 15:32:12,No,No,Escalated
+TKT-1464,Tech B,Resolved,08/18/2026 17:32:24,Yes,No,Duplicate
+TKT-1465,Tech A,Resolved,08/19/2026 09:27:48,Yes,No,User training
+TKT-1466,Tech B,Resolved,08/19/2026 11:45:00,Yes,No,Duplicate
+TKT-1467,Tech B,Resolved,08/19/2026 13:32:00,Yes,No,Duplicate
+TKT-1468,Tech A,Resolved,08/20/2026 17:01:12,Yes,No,Fixed
+TKT-1469,Tech D,Resolved,08/20/2026 19:11:36,No,No,Config change
+TKT-1470,Tech A,Resolved,08/20/2026 18:05:24,No,Yes,Fixed
+TKT-1471,Tech C,Resolved,08/21/2026 17:22:36,Yes,No,Replaced hardware
+TKT-1472,Tech B,Resolved,08/24/2026 16:37:48,No,No,Replaced hardware
+TKT-1473,Tech C,Resolved,08/24/2026 21:48:36,Yes,No,User training
+TKT-1474,Tech B,Resolved,08/25/2026 15:05:36,No,No,User training
+TKT-1475,Tech C,Resolved,08/25/2026 18:35:00,Yes,No,Escalated
+TKT-1476,Tech B,Resolved,08/25/2026 20:53:12,No,No,Duplicate
+TKT-1477,Tech A,Resolved,08/25/2026 11:08:12,No,No,Replaced hardware
+TKT-1478,Tech B,Resolved,08/26/2026 13:35:48,Yes,No,Replaced hardware
+TKT-1479,Tech B,Resolved,08/26/2026 21:49:48,Yes,No,Escalated
+TKT-1480,Tech A,Resolved,08/26/2026 13:51:48,No,No,Config change
+TKT-1481,Tech D,Resolved,08/29/2026 06:37:12,Yes,No,Fixed
+TKT-1482,Tech A,Resolved,08/31/2026 11:33:12,No,No,Config change
+TKT-1483,Tech D,Resolved,09/01/2026 20:10:00,No,No,Fixed
+TKT-1484,Tech B,Resolved,09/01/2026 11:34:24,Yes,No,Replaced hardware
+TKT-1485,Tech A,Resolved,09/01/2026 19:59:24,Yes,No,Replaced hardware
+TKT-1486,Tech A,Resolved,09/01/2026 09:34:24,Yes,No,Escalated
+TKT-1487,Tech D,Resolved,09/03/2026 20:42:36,No,No,Replaced hardware
+TKT-1488,Tech D,Resolved,09/03/2026 19:33:12,No,No,Escalated
+TKT-1489,Tech B,Resolved,09/04/2026 12:57:00,Yes,No,Fixed
+TKT-1490,Tech A,Resolved,09/07/2026 16:25:24,Yes,No,User training
+TKT-1491,Tech B,Resolved,09/07/2026 17:12:24,Yes,No,Duplicate
+TKT-1492,Tech A,Resolved,09/07/2026 11:51:24,Yes,No,Config change
+TKT-1493,Tech D,Resolved,09/08/2026 02:13:00,No,No,Escalated
+TKT-1494,Tech A,Resolved,09/08/2026 18:37:24,Yes,No,Config change
+TKT-1495,Tech B,Resolved,09/09/2026 14:57:00,No,No,User training
+TKT-1496,Tech D,Resolved,09/09/2026 17:19:36,No,No,User training
+TKT-1497,Tech A,Resolved,09/09/2026 13:29:12,Yes,No,Replaced hardware
+TKT-1498,Tech D,Resolved,09/10/2026 17:08:00,Yes,No,Replaced hardware
+TKT-1499,Tech C,Resolved,09/10/2026 17:50:00,No,No,Escalated
+TKT-1500,Tech B,Resolved,09/11/2026 07:09:24,Yes,No,Config change
+TKT-1501,Tech C,Resolved,09/11/2026 23:09:48,No,No,Escalated
+TKT-1502,Tech A,Resolved,09/11/2026 08:48:00,Yes,No,Fixed
+TKT-1503,Tech D,Resolved,09/11/2026 16:01:00,No,No,Escalated
+TKT-1504,Tech D,Resolved,09/11/2026 21:44:36,Yes,No,Escalated
+TKT-1505,Tech C,Resolved,09/14/2026 21:19:36,Yes,No,Config change
+TKT-1506,Tech C,Resolved,09/14/2026 13:36:12,Yes,No,Fixed
+TKT-1507,Tech D,Resolved,09/15/2026 10:47:48,No,No,User training
+TKT-1508,Tech D,Resolved,09/15/2026 11:25:12,Yes,No,Duplicate
+TKT-1509,Tech D,Resolved,09/15/2026 15:44:24,Yes,No,User training
+TKT-1510,Tech A,Resolved,09/15/2026 17:47:12,Yes,No,Fixed
+TKT-1511,Tech C,Resolved,09/16/2026 21:54:36,Yes,No,User training
+TKT-1512,Tech D,Resolved,09/16/2026 17:33:48,Yes,No,Config change
+TKT-1513,Tech B,Resolved,09/16/2026 19:09:36,No,No,Escalated
+TKT-1514,Tech A,Resolved,09/17/2026 09:39:12,Yes,No,User training
+TKT-1515,Tech A,Resolved,09/17/2026 14:43:24,No,No,Replaced hardware
+TKT-1516,Tech B,Resolved,09/17/2026 14:47:48,Yes,No,Duplicate
+TKT-1517,Tech C,Resolved,09/17/2026 15:41:24,Yes,No,Replaced hardware
+TKT-1518,Tech A,Resolved,09/18/2026 13:08:48,No,No,User training
+TKT-1519,Tech A,Resolved,09/18/2026 09:49:24,Yes,No,Config change
+TKT-1520,Tech C,Resolved,09/18/2026 20:42:12,Yes,No,Fixed
+TKT-1521,Tech D,Resolved,09/21/2026 15:23:00,Yes,No,Escalated
+TKT-1522,Tech C,Resolved,09/22/2026 17:22:24,No,No,Escalated
+TKT-1523,Tech B,Resolved,09/22/2026 16:15:36,Yes,No,Replaced hardware
+TKT-1524,Tech D,Resolved,09/28/2026 09:09:12,Yes,No,Duplicate
+TKT-1525,Tech A,Resolved,09/28/2026 14:59:12,Yes,No,Replaced hardware
+TKT-1526,Tech D,Resolved,09/28/2026 11:31:12,No,No,User training
+TKT-1527,Tech D,Resolved,09/29/2026 14:50:24,No,No,Duplicate
+TKT-1528,Tech D,Resolved,09/29/2026 09:47:00,Yes,No,Escalated
+TKT-1529,Tech D,Resolved,09/30/2026 12:17:48,No,Yes,Escalated
+TKT-1530,Tech B,Resolved,09/30/2026 22:43:24,No,No,Escalated
+TKT-1531,Tech A,Resolved,09/30/2026 17:25:48,Yes,No,Config change
+TKT-1532,Tech D,Resolved,09/30/2026 18:00:36,No,No,Escalated
+TKT-1533,Tech B,Resolved,10/01/2026 15:55:12,No,No,User training
+TKT-1534,Tech A,Resolved,10/01/2026 16:39:48,Yes,No,User training
+TKT-1535,Tech A,Resolved,10/02/2026 16:45:36,Yes,No,Fixed
+TKT-1536,Tech B,Resolved,10/05/2026 18:10:36,Yes,No,Replaced hardware
+TKT-1537,Tech C,Resolved,10/05/2026 14:29:12,Yes,No,Config change
+TKT-1538,Tech C,Resolved,10/05/2026 14:57:36,No,No,Escalated
+TKT-1539,Tech D,Resolved,10/07/2026 01:34:24,No,No,Fixed
+TKT-1540,Tech B,Resolved,10/06/2026 12:28:48,Yes,No,User training
+TKT-1541,Tech D,Resolved,10/06/2026 15:11:48,No,No,Duplicate
+TKT-1542,Tech C,Resolved,10/08/2026 09:19:24,Yes,No,Escalated
+TKT-1543,Tech D,Resolved,10/07/2026 14:49:48,Yes,No,Escalated
+TKT-1544,Tech D,Resolved,10/07/2026 14:44:24,Yes,No,Escalated
+TKT-1545,Tech A,Resolved,10/08/2026 04:44:12,Yes,No,Duplicate
+TKT-1546,Tech A,Resolved,10/08/2026 17:17:00,Yes,No,Escalated
+TKT-1547,Tech C,Resolved,10/08/2026 14:26:12,Yes,No,Config change
+TKT-1548,Tech A,Resolved,10/12/2026 12:26:48,No,No,Replaced hardware
+TKT-1549,Tech B,Resolved,10/13/2026 11:28:48,Yes,No,Duplicate
+TKT-1550,Tech D,Resolved,10/15/2026 10:40:48,Yes,No,Replaced hardware
+TKT-1551,Tech D,Resolved,10/16/2026 02:35:00,Yes,No,Duplicate
+TKT-1552,Tech A,Resolved,10/16/2026 02:04:12,Yes,No,User training
+TKT-1553,Tech A,Resolved,10/15/2026 13:23:48,Yes,No,Replaced hardware
+TKT-1554,Tech A,Resolved,10/16/2026 15:26:12,Yes,No,Config change
+TKT-1555,Tech B,Resolved,10/16/2026 22:21:24,Yes,No,User training
+TKT-1556,Tech B,Resolved,10/16/2026 21:57:24,Yes,No,User training
+TKT-1557,Tech D,Resolved,10/19/2026 17:01:00,No,No,Replaced hardware
+TKT-1558,Tech C,Resolved,10/19/2026 10:30:48,Yes,No,Config change
+TKT-1559,Tech A,Resolved,10/19/2026 16:50:00,Yes,No,Fixed
+TKT-1560,Tech D,Resolved,10/20/2026 16:25:12,Yes,No,User training
+TKT-1561,Tech C,Resolved,10/20/2026 12:08:24,Yes,No,Duplicate
+TKT-1562,Tech B,Resolved,10/20/2026 12:44:12,No,No,Escalated
+TKT-1563,Tech A,Resolved,10/21/2026 13:59:36,Yes,No,User training
+TKT-1564,Tech A,Resolved,10/21/2026 15:12:48,Yes,No,Replaced hardware
+TKT-1565,Tech D,Resolved,10/21/2026 18:34:00,No,No,User training
+TKT-1566,Tech D,Resolved,10/22/2026 14:48:12,Yes,No,Duplicate
+TKT-1567,Tech B,Resolved,10/22/2026 10:56:12,No,No,User training
+TKT-1568,Tech A,Resolved,10/22/2026 17:03:48,No,No,Escalated
+TKT-1569,Tech C,Resolved,10/23/2026 11:33:48,Yes,No,Config change
+TKT-1570,Tech D,Resolved,10/23/2026 17:29:36,Yes,No,Replaced hardware
+TKT-1571,Tech D,Resolved,10/23/2026 22:22:00,No,No,User training
+TKT-1572,Tech B,Resolved,10/23/2026 09:23:12,Yes,No,Replaced hardware
+TKT-1573,Tech A,Resolved,10/26/2026 17:35:24,No,No,Duplicate
+TKT-1574,Tech B,Resolved,10/26/2026 11:13:00,Yes,No,Escalated
+TKT-1575,Tech D,Resolved,10/27/2026 12:43:00,Yes,No,Config change
+TKT-1576,Tech A,Resolved,10/27/2026 09:53:00,No,No,Duplicate
+TKT-1577,Tech D,Resolved,10/28/2026 15:17:48,No,No,Escalated
+TKT-1578,Tech A,Resolved,10/29/2026 12:59:36,Yes,No,Config change
+TKT-1579,Tech D,Resolved,10/29/2026 17:34:36,Yes,No,Replaced hardware
+TKT-1580,Tech A,Resolved,10/29/2026 08:26:24,No,No,Config change
+TKT-1581,Tech B,Resolved,10/29/2026 18:08:48,Yes,No,User training
+TKT-1582,Tech C,Resolved,10/30/2026 10:41:24,Yes,No,Config change
+TKT-1583,Tech D,Resolved,10/30/2026 11:21:00,Yes,No,Fixed
+TKT-1584,Tech B,Resolved,10/30/2026 22:07:24,Yes,No,User training
+TKT-1585,Tech C,Resolved,11/03/2026 02:12:48,No,No,Config change
+TKT-1586,Tech D,Resolved,11/02/2026 15:08:48,Yes,No,Fixed
+TKT-1587,Tech B,Resolved,11/02/2026 13:31:00,Yes,No,Fixed
+TKT-1588,Tech B,Resolved,11/03/2026 11:43:36,Yes,No,Replaced hardware
+TKT-1589,Tech A,Resolved,11/04/2026 18:53:00,No,No,Escalated
+TKT-1590,Tech A,Resolved,11/04/2026 21:14:00,Yes,No,Escalated
+TKT-1591,Tech C,Resolved,11/04/2026 15:20:00,Yes,No,Duplicate
+TKT-1592,Tech B,Resolved,11/04/2026 21:23:00,No,No,User training
+TKT-1593,Tech C,Resolved,11/06/2026 10:37:48,Yes,No,Duplicate
+TKT-1594,Tech A,Resolved,11/06/2026 13:56:12,Yes,No,User training
+TKT-1595,Tech A,Resolved,11/06/2026 19:03:00,Yes,No,Escalated
+TKT-1596,Tech A,Resolved,11/10/2026 14:53:48,No,Yes,User training
+TKT-1597,Tech A,Resolved,11/10/2026 19:41:24,Yes,No,Fixed
+TKT-1598,Tech A,Resolved,11/10/2026 17:27:36,Yes,No,Escalated
+TKT-1599,Tech A,Resolved,11/10/2026 16:29:12,Yes,No,Duplicate
+TKT-1600,Tech C,Resolved,11/11/2026 12:41:36,Yes,No,User training
+TKT-1601,Tech D,Resolved,11/11/2026 13:03:12,Yes,No,Escalated
+TKT-1602,Tech B,Resolved,11/11/2026 14:26:24,Yes,No,Escalated
+TKT-1603,Tech B,Resolved,11/12/2026 11:32:12,Yes,No,Config change
+TKT-1604,Tech A,Resolved,11/12/2026 09:32:48,Yes,No,Escalated
+TKT-1605,Tech A,Resolved,11/12/2026 10:58:36,Yes,No,Duplicate
+TKT-1606,Tech D,Resolved,11/16/2026 10:30:36,No,No,Escalated
+TKT-1607,Tech D,Resolved,11/16/2026 14:04:36,Yes,No,Duplicate
+TKT-1608,Tech C,Resolved,11/16/2026 19:24:48,Yes,No,Escalated
+TKT-1609,Tech B,Resolved,11/19/2026 16:22:24,Yes,No,Fixed
+TKT-1610,Tech C,Resolved,11/19/2026 11:18:00,No,No,Replaced hardware
+TKT-1611,Tech A,Resolved,11/24/2026 04:45:48,Yes,No,Duplicate
+TKT-1612,Tech C,Resolved,11/24/2026 17:49:12,No,No,Fixed
+TKT-1613,Tech A,In Progress,,No,No,Unresolved
+TKT-1614,Tech B,In Progress,,No,No,Unresolved
+TKT-1615,Tech C,Open,,No,No,Unresolved
+TKT-1616,Tech C,Resolved,11/25/2026 18:02:12,Yes,No,Duplicate
+TKT-1617,Tech A,Open,,No,No,Unresolved
+TKT-1618,Tech B,Resolved,11/25/2026 15:35:12,No,No,User training
+TKT-1619,Tech A,Open,,No,No,Unresolved
+TKT-1620,Tech A,In Progress,,No,No,Unresolved
+TKT-1621,Tech B,Open,,No,No,Unresolved
+TKT-1622,Tech B,Resolved,11/27/2026 12:33:36,No,Yes,Duplicate

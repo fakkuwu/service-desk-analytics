@@ -1,0 +1,15 @@
+Total Tickets = COUNTROWS(Tickets)
+
+Resolved Tickets = CALCULATE(COUNTROWS(Tickets), Tickets[Status] = "Resolved")
+
+Open Backlog = COALESCE(CALCULATE(COUNTROWS(Tickets), Tickets[Status] <> "Resolved"), 0)
+
+FCR % = DIVIDE(CALCULATE(SUM(Tickets[FCR]), Tickets[Status] = "Resolved"), [Resolved Tickets])
+
+Avg Hours to Resolve = AVERAGE(Tickets[Hours To Resolve])
+
+Median Hours to Resolve = MEDIAN(Tickets[Hours To Resolve])
+
+Reopen % = DIVIDE(SUM(Tickets[Reopened]), [Resolved Tickets])
+
+Tried Nothing First % = DIVIDE(COALESCE(CALCULATE(COUNTROWS(Tickets), KEEPFILTERS(Tickets[Steps Tried] = "None")), 0), [Total Tickets])
